@@ -1,0 +1,5 @@
+raw/
+f1.db
+__pycache__/
+~$*
+.vercel/

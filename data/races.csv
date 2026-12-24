@@ -1,0 +1,1173 @@
+﻿race_id,year,round,race_date,grand_prix,circuit,circuit_layout,circuit_country
+1,1950,1,1950-05-13,Great Britain,Silverstone,silverstone-1,United Kingdom
+2,1950,2,1950-05-21,Monaco,Monaco,monaco-1,Monaco
+3,1950,3,1950-05-30,Indianapolis,Indianapolis,indianapolis-1,United States of America
+4,1950,4,1950-06-04,Switzerland,Bremgarten,bremgarten-1,Switzerland
+5,1950,5,1950-06-18,Belgium,Spa-Francorchamps,spa-francorchamps-1,Belgium
+6,1950,6,1950-07-02,France,Reims-Gueux,reims-1,France
+7,1950,7,1950-09-03,Italy,Monza,monza-1,Italy
+8,1951,1,1951-05-27,Switzerland,Bremgarten,bremgarten-1,Switzerland
+9,1951,2,1951-05-30,Indianapolis,Indianapolis,indianapolis-1,United States of America
+10,1951,3,1951-06-17,Belgium,Spa-Francorchamps,spa-francorchamps-1,Belgium
+11,1951,4,1951-07-01,France,Reims-Gueux,reims-1,France
+12,1951,5,1951-07-14,Great Britain,Silverstone,silverstone-1,United Kingdom
+13,1951,6,1951-07-29,Germany,Nürburgring,nurburgring-1,Germany
+14,1951,7,1951-09-16,Italy,Monza,monza-1,Italy
+15,1951,8,1951-10-28,Spain,Pedralbes,pedralbes-1,Spain
+16,1952,1,1952-05-18,Switzerland,Bremgarten,bremgarten-1,Switzerland
+17,1952,2,1952-05-30,Indianapolis,Indianapolis,indianapolis-1,United States of America
+18,1952,3,1952-06-22,Belgium,Spa-Francorchamps,spa-francorchamps-1,Belgium
+19,1952,4,1952-07-06,France,Rouen-Les-Essarts,rouen-1,France
+20,1952,5,1952-07-19,Great Britain,Silverstone,silverstone-1,United Kingdom
+21,1952,6,1952-08-03,Germany,Nürburgring,nurburgring-1,Germany
+22,1952,7,1952-08-17,Netherlands,Zandvoort,zandvoort-1,Netherlands
+23,1952,8,1952-09-07,Italy,Monza,monza-1,Italy
+24,1953,1,1953-01-18,Argentina,Juan y Oscar Gálvez,buenos-aires-1,Argentina
+25,1953,2,1953-05-30,Indianapolis,Indianapolis,indianapolis-1,United States of America
+26,1953,3,1953-06-07,Netherlands,Zandvoort,zandvoort-1,Netherlands
+27,1953,4,1953-06-21,Belgium,Spa-Francorchamps,spa-francorchamps-1,Belgium
+28,1953,5,1953-07-05,France,Reims-Gueux,reims-2,France
+29,1953,6,1953-07-18,Great Britain,Silverstone,silverstone-1,United Kingdom
+30,1953,7,1953-08-02,Germany,Nürburgring,nurburgring-1,Germany
+31,1953,8,1953-08-23,Switzerland,Bremgarten,bremgarten-1,Switzerland
+32,1953,9,1953-09-13,Italy,Monza,monza-1,Italy
+33,1954,1,1954-01-17,Argentina,Juan y Oscar Gálvez,buenos-aires-1,Argentina
+34,1954,2,1954-05-31,Indianapolis,Indianapolis,indianapolis-1,United States of America
+35,1954,3,1954-06-20,Belgium,Spa-Francorchamps,spa-francorchamps-1,Belgium
+36,1954,4,1954-07-04,France,Reims-Gueux,reims-2,France
+37,1954,5,1954-07-17,Great Britain,Silverstone,silverstone-1,United Kingdom
+38,1954,6,1954-08-01,Germany,Nürburgring,nurburgring-1,Germany
+39,1954,7,1954-08-22,Switzerland,Bremgarten,bremgarten-1,Switzerland
+40,1954,8,1954-09-05,Italy,Monza,monza-1,Italy
+41,1954,9,1954-10-24,Spain,Pedralbes,pedralbes-1,Spain
+42,1955,1,1955-01-16,Argentina,Juan y Oscar Gálvez,buenos-aires-1,Argentina
+43,1955,2,1955-05-22,Monaco,Monaco,monaco-2,Monaco
+44,1955,3,1955-05-30,Indianapolis,Indianapolis,indianapolis-1,United States of America
+45,1955,4,1955-06-05,Belgium,Spa-Francorchamps,spa-francorchamps-1,Belgium
+46,1955,5,1955-06-19,Netherlands,Zandvoort,zandvoort-1,Netherlands
+47,1955,6,1955-07-16,Great Britain,Aintree,aintree-1,United Kingdom
+48,1955,7,1955-09-11,Italy,Monza,monza-2,Italy
+49,1956,1,1956-01-22,Argentina,Juan y Oscar Gálvez,buenos-aires-1,Argentina
+50,1956,2,1956-05-13,Monaco,Monaco,monaco-2,Monaco
+51,1956,3,1956-05-30,Indianapolis,Indianapolis,indianapolis-1,United States of America
+52,1956,4,1956-06-03,Belgium,Spa-Francorchamps,spa-francorchamps-1,Belgium
+53,1956,5,1956-07-01,France,Reims-Gueux,reims-2,France
+54,1956,6,1956-07-14,Great Britain,Silverstone,silverstone-1,United Kingdom
+55,1956,7,1956-08-05,Germany,Nürburgring,nurburgring-1,Germany
+56,1956,8,1956-09-02,Italy,Monza,monza-2,Italy
+57,1957,1,1957-01-13,Argentina,Juan y Oscar Gálvez,buenos-aires-1,Argentina
+58,1957,2,1957-05-19,Monaco,Monaco,monaco-2,Monaco
+59,1957,3,1957-05-30,Indianapolis,Indianapolis,indianapolis-1,United States of America
+60,1957,4,1957-07-07,France,Rouen-Les-Essarts,rouen-2,France
+61,1957,5,1957-07-20,Great Britain,Aintree,aintree-1,United Kingdom
+62,1957,6,1957-08-04,Germany,Nürburgring,nurburgring-1,Germany
+63,1957,7,1957-08-18,Pescara,Pescara,pescara-1,Italy
+64,1957,8,1957-09-08,Italy,Monza,monza-3,Italy
+65,1958,1,1958-01-19,Argentina,Juan y Oscar Gálvez,buenos-aires-1,Argentina
+66,1958,2,1958-05-18,Monaco,Monaco,monaco-2,Monaco
+67,1958,3,1958-05-26,Netherlands,Zandvoort,zandvoort-1,Netherlands
+68,1958,4,1958-05-30,Indianapolis,Indianapolis,indianapolis-1,United States of America
+69,1958,5,1958-06-15,Belgium,Spa-Francorchamps,spa-francorchamps-1,Belgium
+70,1958,6,1958-07-06,France,Reims-Gueux,reims-2,France
+71,1958,7,1958-07-19,Great Britain,Silverstone,silverstone-1,United Kingdom
+72,1958,8,1958-08-03,Germany,Nürburgring,nurburgring-1,Germany
+73,1958,9,1958-08-24,Portugal,Boavista,porto-1,Portugal
+74,1958,10,1958-09-07,Italy,Monza,monza-3,Italy
+75,1958,11,1958-10-19,Morocco,Ain-Diab,ain-diab-1,Morocco
+76,1959,1,1959-05-10,Monaco,Monaco,monaco-2,Monaco
+77,1959,2,1959-05-30,Indianapolis,Indianapolis,indianapolis-1,United States of America
+78,1959,3,1959-05-31,Netherlands,Zandvoort,zandvoort-1,Netherlands
+79,1959,4,1959-07-05,France,Reims-Gueux,reims-2,France
+80,1959,5,1959-07-18,Great Britain,Aintree,aintree-1,United Kingdom
+81,1959,6,1959-08-02,Germany,AVUS,avus-1,Germany
+82,1959,7,1959-08-23,Portugal,Monsanto,monsanto-1,Portugal
+83,1959,8,1959-09-13,Italy,Monza,monza-3,Italy
+84,1959,9,1959-12-12,United States,Sebring,sebring-1,United States of America
+85,1960,1,1960-02-07,Argentina,Juan y Oscar Gálvez,buenos-aires-1,Argentina
+86,1960,2,1960-05-29,Monaco,Monaco,monaco-2,Monaco
+87,1960,3,1960-05-30,Indianapolis,Indianapolis,indianapolis-1,United States of America
+88,1960,4,1960-06-06,Netherlands,Zandvoort,zandvoort-1,Netherlands
+89,1960,5,1960-06-19,Belgium,Spa-Francorchamps,spa-francorchamps-1,Belgium
+90,1960,6,1960-07-03,France,Reims-Gueux,reims-2,France
+91,1960,7,1960-07-16,Great Britain,Silverstone,silverstone-1,United Kingdom
+92,1960,8,1960-08-14,Portugal,Boavista,porto-1,Portugal
+93,1960,9,1960-09-04,Italy,Monza,monza-2,Italy
+94,1960,10,1960-11-20,United States,Riverside,riverside-1,United States of America
+95,1961,1,1961-05-14,Monaco,Monaco,monaco-2,Monaco
+96,1961,2,1961-05-22,Netherlands,Zandvoort,zandvoort-1,Netherlands
+97,1961,3,1961-06-18,Belgium,Spa-Francorchamps,spa-francorchamps-1,Belgium
+98,1961,4,1961-07-02,France,Reims-Gueux,reims-2,France
+99,1961,5,1961-07-15,Great Britain,Aintree,aintree-1,United Kingdom
+100,1961,6,1961-08-06,Germany,Nürburgring,nurburgring-1,Germany
+101,1961,7,1961-09-10,Italy,Monza,monza-2,Italy
+102,1961,8,1961-10-08,United States,Watkins Glen,watkins-glen-1,United States of America
+103,1962,1,1962-05-20,Netherlands,Zandvoort,zandvoort-1,Netherlands
+104,1962,2,1962-06-03,Monaco,Monaco,monaco-2,Monaco
+105,1962,3,1962-06-17,Belgium,Spa-Francorchamps,spa-francorchamps-1,Belgium
+106,1962,4,1962-07-08,France,Rouen-Les-Essarts,rouen-2,France
+107,1962,5,1962-07-21,Great Britain,Aintree,aintree-1,United Kingdom
+108,1962,6,1962-08-05,Germany,Nürburgring,nurburgring-1,Germany
+109,1962,7,1962-09-16,Italy,Monza,monza-3,Italy
+110,1962,8,1962-10-07,United States,Watkins Glen,watkins-glen-1,United States of America
+111,1962,9,1962-12-29,South Africa,Prince George,east-london-1,South Africa
+112,1963,1,1963-05-26,Monaco,Monaco,monaco-2,Monaco
+113,1963,2,1963-06-09,Belgium,Spa-Francorchamps,spa-francorchamps-1,Belgium
+114,1963,3,1963-06-23,Netherlands,Zandvoort,zandvoort-1,Netherlands
+115,1963,4,1963-06-30,France,Reims-Gueux,reims-2,France
+116,1963,5,1963-07-20,Great Britain,Silverstone,silverstone-1,United Kingdom
+117,1963,6,1963-08-04,Germany,Nürburgring,nurburgring-1,Germany
+118,1963,7,1963-09-08,Italy,Monza,monza-3,Italy
+119,1963,8,1963-10-06,United States,Watkins Glen,watkins-glen-1,United States of America
+120,1963,9,1963-10-27,Mexico,Hermanos Rodríguez,mexico-city-1,Mexico
+121,1963,10,1963-12-28,South Africa,Prince George,east-london-1,South Africa
+122,1964,1,1964-05-10,Monaco,Monaco,monaco-2,Monaco
+123,1964,2,1964-05-24,Netherlands,Zandvoort,zandvoort-1,Netherlands
+124,1964,3,1964-06-14,Belgium,Spa-Francorchamps,spa-francorchamps-1,Belgium
+125,1964,4,1964-06-28,France,Rouen-Les-Essarts,rouen-2,France
+126,1964,5,1964-07-11,Great Britain,Brands Hatch,brands-hatch-1,United Kingdom
+127,1964,6,1964-08-02,Germany,Nürburgring,nurburgring-1,Germany
+128,1964,7,1964-08-23,Austria,Zeltweg,zeltweg-1,Austria
+129,1964,8,1964-09-06,Italy,Monza,monza-3,Italy
+130,1964,9,1964-10-04,United States,Watkins Glen,watkins-glen-1,United States of America
+131,1964,10,1964-10-25,Mexico,Hermanos Rodríguez,mexico-city-1,Mexico
+132,1965,1,1965-01-01,South Africa,Prince George,east-london-1,South Africa
+133,1965,2,1965-05-30,Monaco,Monaco,monaco-2,Monaco
+134,1965,3,1965-06-13,Belgium,Spa-Francorchamps,spa-francorchamps-1,Belgium
+135,1965,4,1965-06-27,France,Charade,clermont-ferrand-1,France
+136,1965,5,1965-07-10,Great Britain,Silverstone,silverstone-1,United Kingdom
+137,1965,6,1965-07-18,Netherlands,Zandvoort,zandvoort-1,Netherlands
+138,1965,7,1965-08-01,Germany,Nürburgring,nurburgring-1,Germany
+139,1965,8,1965-09-12,Italy,Monza,monza-3,Italy
+140,1965,9,1965-10-03,United States,Watkins Glen,watkins-glen-1,United States of America
+141,1965,10,1965-10-24,Mexico,Hermanos Rodríguez,mexico-city-1,Mexico
+142,1966,1,1966-05-22,Monaco,Monaco,monaco-2,Monaco
+143,1966,2,1966-06-12,Belgium,Spa-Francorchamps,spa-francorchamps-1,Belgium
+144,1966,3,1966-07-03,France,Reims-Gueux,reims-2,France
+145,1966,4,1966-07-16,Great Britain,Brands Hatch,brands-hatch-1,United Kingdom
+146,1966,5,1966-07-24,Netherlands,Zandvoort,zandvoort-1,Netherlands
+147,1966,6,1966-08-07,Germany,Nürburgring,nurburgring-1,Germany
+148,1966,7,1966-09-04,Italy,Monza,monza-3,Italy
+149,1966,8,1966-10-02,United States,Watkins Glen,watkins-glen-1,United States of America
+150,1966,9,1966-10-23,Mexico,Hermanos Rodríguez,mexico-city-1,Mexico
+151,1967,1,1967-01-02,South Africa,Kyalami,kyalami-1,South Africa
+152,1967,2,1967-05-07,Monaco,Monaco,monaco-2,Monaco
+153,1967,3,1967-06-04,Netherlands,Zandvoort,zandvoort-1,Netherlands
+154,1967,4,1967-06-18,Belgium,Spa-Francorchamps,spa-francorchamps-1,Belgium
+155,1967,5,1967-07-02,France,Bugatti,bugatti-1,France
+156,1967,6,1967-07-15,Great Britain,Silverstone,silverstone-1,United Kingdom
+157,1967,7,1967-08-06,Germany,Nürburgring,nurburgring-1,Germany
+158,1967,8,1967-08-27,Canada,Mosport,mosport-1,Canada
+159,1967,9,1967-09-10,Italy,Monza,monza-3,Italy
+160,1967,10,1967-10-01,United States,Watkins Glen,watkins-glen-1,United States of America
+161,1967,11,1967-10-22,Mexico,Hermanos Rodríguez,mexico-city-1,Mexico
+162,1968,1,1968-01-01,South Africa,Kyalami,kyalami-1,South Africa
+163,1968,2,1968-05-12,Spain,Jarama,jarama-1,Spain
+164,1968,3,1968-05-26,Monaco,Monaco,monaco-2,Monaco
+165,1968,4,1968-06-09,Belgium,Spa-Francorchamps,spa-francorchamps-1,Belgium
+166,1968,5,1968-06-23,Netherlands,Zandvoort,zandvoort-1,Netherlands
+167,1968,6,1968-07-07,France,Rouen-Les-Essarts,rouen-2,France
+168,1968,7,1968-07-20,Great Britain,Brands Hatch,brands-hatch-1,United Kingdom
+169,1968,8,1968-08-04,Germany,Nürburgring,nurburgring-1,Germany
+170,1968,9,1968-09-08,Italy,Monza,monza-3,Italy
+171,1968,10,1968-09-22,Canada,Mont-Tremblant,mont-tremblant-1,Canada
+172,1968,11,1968-10-06,United States,Watkins Glen,watkins-glen-1,United States of America
+173,1968,12,1968-11-03,Mexico,Hermanos Rodríguez,mexico-city-1,Mexico
+174,1969,1,1969-03-01,South Africa,Kyalami,kyalami-1,South Africa
+175,1969,2,1969-05-04,Spain,Montjuïc,montjuic-1,Spain
+176,1969,3,1969-05-18,Monaco,Monaco,monaco-2,Monaco
+177,1969,4,1969-06-21,Netherlands,Zandvoort,zandvoort-1,Netherlands
+178,1969,5,1969-07-06,France,Charade,clermont-ferrand-1,France
+179,1969,6,1969-07-19,Great Britain,Silverstone,silverstone-1,United Kingdom
+180,1969,7,1969-08-03,Germany,Nürburgring,nurburgring-1,Germany
+181,1969,8,1969-09-07,Italy,Monza,monza-3,Italy
+182,1969,9,1969-09-20,Canada,Mosport,mosport-1,Canada
+183,1969,10,1969-10-05,United States,Watkins Glen,watkins-glen-1,United States of America
+184,1969,11,1969-10-19,Mexico,Hermanos Rodríguez,mexico-city-1,Mexico
+185,1970,1,1970-03-07,South Africa,Kyalami,kyalami-1,South Africa
+186,1970,2,1970-04-19,Spain,Jarama,jarama-1,Spain
+187,1970,3,1970-05-10,Monaco,Monaco,monaco-2,Monaco
+188,1970,4,1970-06-07,Belgium,Spa-Francorchamps,spa-francorchamps-1,Belgium
+189,1970,5,1970-06-21,Netherlands,Zandvoort,zandvoort-1,Netherlands
+190,1970,6,1970-07-05,France,Charade,clermont-ferrand-1,France
+191,1970,7,1970-07-18,Great Britain,Brands Hatch,brands-hatch-1,United Kingdom
+192,1970,8,1970-08-02,Germany,Hockenheimring,hockenheimring-1,Germany
+193,1970,9,1970-08-16,Austria,Red Bull Ring,spielberg-1,Austria
+194,1970,10,1970-09-06,Italy,Monza,monza-3,Italy
+195,1970,11,1970-09-20,Canada,Mont-Tremblant,mont-tremblant-1,Canada
+196,1970,12,1970-10-04,United States,Watkins Glen,watkins-glen-1,United States of America
+197,1970,13,1970-10-25,Mexico,Hermanos Rodríguez,mexico-city-1,Mexico
+198,1971,1,1971-03-06,South Africa,Kyalami,kyalami-1,South Africa
+199,1971,2,1971-04-18,Spain,Montjuïc,montjuic-1,Spain
+200,1971,3,1971-05-23,Monaco,Monaco,monaco-2,Monaco
+201,1971,4,1971-06-20,Netherlands,Zandvoort,zandvoort-1,Netherlands
+202,1971,5,1971-07-04,France,Paul Ricard,paul-ricard-1,France
+203,1971,6,1971-07-17,Great Britain,Silverstone,silverstone-1,United Kingdom
+204,1971,7,1971-08-01,Germany,Nürburgring,nurburgring-1,Germany
+205,1971,8,1971-08-15,Austria,Red Bull Ring,spielberg-1,Austria
+206,1971,9,1971-09-05,Italy,Monza,monza-3,Italy
+207,1971,10,1971-09-19,Canada,Mosport,mosport-1,Canada
+208,1971,11,1971-10-03,United States,Watkins Glen,watkins-glen-2,United States of America
+209,1972,1,1972-01-23,Argentina,Juan y Oscar Gálvez,buenos-aires-2,Argentina
+210,1972,2,1972-03-04,South Africa,Kyalami,kyalami-1,South Africa
+211,1972,3,1972-05-01,Spain,Jarama,jarama-1,Spain
+212,1972,4,1972-05-14,Monaco,Monaco,monaco-2,Monaco
+213,1972,5,1972-06-04,Belgium,Nivelles-Baulers,nivelles-1,Belgium
+214,1972,6,1972-07-02,France,Charade,clermont-ferrand-1,France
+215,1972,7,1972-07-15,Great Britain,Brands Hatch,brands-hatch-1,United Kingdom
+216,1972,8,1972-07-30,Germany,Nürburgring,nurburgring-1,Germany
+217,1972,9,1972-08-13,Austria,Red Bull Ring,spielberg-1,Austria
+218,1972,10,1972-09-10,Italy,Monza,monza-4,Italy
+219,1972,11,1972-09-24,Canada,Mosport,mosport-1,Canada
+220,1972,12,1972-10-08,United States,Watkins Glen,watkins-glen-2,United States of America
+221,1973,1,1973-01-28,Argentina,Juan y Oscar Gálvez,buenos-aires-2,Argentina
+222,1973,2,1973-02-11,Brazil,José Carlos Pace,interlagos-1,Brazil
+223,1973,3,1973-03-03,South Africa,Kyalami,kyalami-1,South Africa
+224,1973,4,1973-04-29,Spain,Montjuïc,montjuic-1,Spain
+225,1973,5,1973-05-20,Belgium,Zolder,zolder-1,Belgium
+226,1973,6,1973-06-03,Monaco,Monaco,monaco-3,Monaco
+227,1973,7,1973-06-17,Sweden,Anderstorp Raceway,anderstorp-1,Sweden
+228,1973,8,1973-07-01,France,Paul Ricard,paul-ricard-1,France
+229,1973,9,1973-07-14,Great Britain,Silverstone,silverstone-1,United Kingdom
+230,1973,10,1973-07-29,Netherlands,Zandvoort,zandvoort-2,Netherlands
+231,1973,11,1973-08-05,Germany,Nürburgring,nurburgring-1,Germany
+232,1973,12,1973-08-19,Austria,Red Bull Ring,spielberg-1,Austria
+233,1973,13,1973-09-09,Italy,Monza,monza-4,Italy
+234,1973,14,1973-09-23,Canada,Mosport,mosport-1,Canada
+235,1973,15,1973-10-07,United States,Watkins Glen,watkins-glen-2,United States of America
+236,1974,1,1974-01-13,Argentina,Juan y Oscar Gálvez,buenos-aires-3,Argentina
+237,1974,2,1974-01-27,Brazil,José Carlos Pace,interlagos-1,Brazil
+238,1974,3,1974-03-30,South Africa,Kyalami,kyalami-1,South Africa
+239,1974,4,1974-04-28,Spain,Jarama,jarama-1,Spain
+240,1974,5,1974-05-12,Belgium,Nivelles-Baulers,nivelles-1,Belgium
+241,1974,6,1974-05-26,Monaco,Monaco,monaco-3,Monaco
+242,1974,7,1974-06-09,Sweden,Anderstorp Raceway,anderstorp-1,Sweden
+243,1974,8,1974-06-23,Netherlands,Zandvoort,zandvoort-2,Netherlands
+244,1974,9,1974-07-07,France,Dijon-Prenois,dijon-1,France
+245,1974,10,1974-07-20,Great Britain,Brands Hatch,brands-hatch-1,United Kingdom
+246,1974,11,1974-08-04,Germany,Nürburgring,nurburgring-1,Germany
+247,1974,12,1974-08-18,Austria,Red Bull Ring,spielberg-1,Austria
+248,1974,13,1974-09-08,Italy,Monza,monza-5,Italy
+249,1974,14,1974-09-22,Canada,Mosport,mosport-1,Canada
+250,1974,15,1974-10-06,United States,Watkins Glen,watkins-glen-2,United States of America
+251,1975,1,1975-01-12,Argentina,Juan y Oscar Gálvez,buenos-aires-3,Argentina
+252,1975,2,1975-01-26,Brazil,José Carlos Pace,interlagos-1,Brazil
+253,1975,3,1975-03-01,South Africa,Kyalami,kyalami-1,South Africa
+254,1975,4,1975-04-27,Spain,Montjuïc,montjuic-1,Spain
+255,1975,5,1975-05-11,Monaco,Monaco,monaco-3,Monaco
+256,1975,6,1975-05-25,Belgium,Zolder,zolder-2,Belgium
+257,1975,7,1975-06-08,Sweden,Anderstorp Raceway,anderstorp-1,Sweden
+258,1975,8,1975-06-22,Netherlands,Zandvoort,zandvoort-2,Netherlands
+259,1975,9,1975-07-06,France,Paul Ricard,paul-ricard-1,France
+260,1975,10,1975-07-19,Great Britain,Silverstone,silverstone-2,United Kingdom
+261,1975,11,1975-08-03,Germany,Nürburgring,nurburgring-1,Germany
+262,1975,12,1975-08-17,Austria,Red Bull Ring,spielberg-1,Austria
+263,1975,13,1975-09-07,Italy,Monza,monza-5,Italy
+264,1975,14,1975-10-05,United States,Watkins Glen,watkins-glen-3,United States of America
+265,1976,1,1976-01-25,Brazil,José Carlos Pace,interlagos-1,Brazil
+266,1976,2,1976-03-06,South Africa,Kyalami,kyalami-1,South Africa
+267,1976,3,1976-03-28,United States West,Long Beach,long-beach-1,United States of America
+268,1976,4,1976-05-02,Spain,Jarama,jarama-1,Spain
+269,1976,5,1976-05-16,Belgium,Zolder,zolder-2,Belgium
+270,1976,6,1976-05-30,Monaco,Monaco,monaco-4,Monaco
+271,1976,7,1976-06-13,Sweden,Anderstorp Raceway,anderstorp-1,Sweden
+272,1976,8,1976-07-04,France,Paul Ricard,paul-ricard-1,France
+273,1976,9,1976-07-18,Great Britain,Brands Hatch,brands-hatch-2,United Kingdom
+274,1976,10,1976-08-01,Germany,Nürburgring,nurburgring-1,Germany
+275,1976,11,1976-08-15,Austria,Red Bull Ring,spielberg-1,Austria
+276,1976,12,1976-08-29,Netherlands,Zandvoort,zandvoort-2,Netherlands
+277,1976,13,1976-09-12,Italy,Monza,monza-6,Italy
+278,1976,14,1976-10-03,Canada,Mosport,mosport-1,Canada
+279,1976,15,1976-10-10,United States,Watkins Glen,watkins-glen-3,United States of America
+280,1976,16,1976-10-24,Japan,Fuji,fuji-1,Japan
+281,1977,1,1977-01-09,Argentina,Juan y Oscar Gálvez,buenos-aires-3,Argentina
+282,1977,2,1977-01-23,Brazil,José Carlos Pace,interlagos-1,Brazil
+283,1977,3,1977-03-05,South Africa,Kyalami,kyalami-1,South Africa
+284,1977,4,1977-04-03,United States West,Long Beach,long-beach-1,United States of America
+285,1977,5,1977-05-08,Spain,Jarama,jarama-1,Spain
+286,1977,6,1977-05-22,Monaco,Monaco,monaco-4,Monaco
+287,1977,7,1977-06-05,Belgium,Zolder,zolder-2,Belgium
+288,1977,8,1977-06-19,Sweden,Anderstorp Raceway,anderstorp-1,Sweden
+289,1977,9,1977-07-03,France,Dijon-Prenois,dijon-2,France
+290,1977,10,1977-07-16,Great Britain,Silverstone,silverstone-2,United Kingdom
+291,1977,11,1977-07-31,Germany,Hockenheimring,hockenheimring-1,Germany
+292,1977,12,1977-08-14,Austria,Red Bull Ring,spielberg-2,Austria
+293,1977,13,1977-08-28,Netherlands,Zandvoort,zandvoort-2,Netherlands
+294,1977,14,1977-09-11,Italy,Monza,monza-6,Italy
+295,1977,15,1977-10-02,United States,Watkins Glen,watkins-glen-3,United States of America
+296,1977,16,1977-10-09,Canada,Mosport,mosport-1,Canada
+297,1977,17,1977-10-23,Japan,Fuji,fuji-1,Japan
+298,1978,1,1978-01-15,Argentina,Juan y Oscar Gálvez,buenos-aires-3,Argentina
+299,1978,2,1978-01-29,Brazil,Nelson Piquet,jacarepagua-1,Brazil
+300,1978,3,1978-03-04,South Africa,Kyalami,kyalami-1,South Africa
+301,1978,4,1978-04-02,United States West,Long Beach,long-beach-1,United States of America
+302,1978,5,1978-05-07,Monaco,Monaco,monaco-4,Monaco
+303,1978,6,1978-05-21,Belgium,Zolder,zolder-2,Belgium
+304,1978,7,1978-06-04,Spain,Jarama,jarama-1,Spain
+305,1978,8,1978-06-17,Sweden,Anderstorp Raceway,anderstorp-1,Sweden
+306,1978,9,1978-07-02,France,Paul Ricard,paul-ricard-1,France
+307,1978,10,1978-07-16,Great Britain,Brands Hatch,brands-hatch-2,United Kingdom
+308,1978,11,1978-07-30,Germany,Hockenheimring,hockenheimring-1,Germany
+309,1978,12,1978-08-13,Austria,Red Bull Ring,spielberg-2,Austria
+310,1978,13,1978-08-27,Netherlands,Zandvoort,zandvoort-2,Netherlands
+311,1978,14,1978-09-10,Italy,Monza,monza-6,Italy
+312,1978,15,1978-10-01,United States,Watkins Glen,watkins-glen-3,United States of America
+313,1978,16,1978-10-08,Canada,Gilles Villeneuve,montreal-1,Canada
+314,1979,1,1979-01-21,Argentina,Juan y Oscar Gálvez,buenos-aires-3,Argentina
+315,1979,2,1979-02-04,Brazil,José Carlos Pace,interlagos-1,Brazil
+316,1979,3,1979-03-03,South Africa,Kyalami,kyalami-1,South Africa
+317,1979,4,1979-04-08,United States West,Long Beach,long-beach-1,United States of America
+318,1979,5,1979-04-29,Spain,Jarama,jarama-1,Spain
+319,1979,6,1979-05-13,Belgium,Zolder,zolder-2,Belgium
+320,1979,7,1979-05-27,Monaco,Monaco,monaco-4,Monaco
+321,1979,8,1979-07-01,France,Dijon-Prenois,dijon-2,France
+322,1979,9,1979-07-14,Great Britain,Silverstone,silverstone-2,United Kingdom
+323,1979,10,1979-07-29,Germany,Hockenheimring,hockenheimring-1,Germany
+324,1979,11,1979-08-12,Austria,Red Bull Ring,spielberg-2,Austria
+325,1979,12,1979-08-26,Netherlands,Zandvoort,zandvoort-3,Netherlands
+326,1979,13,1979-09-09,Italy,Monza,monza-6,Italy
+327,1979,14,1979-09-30,Canada,Gilles Villeneuve,montreal-2,Canada
+328,1979,15,1979-10-07,United States,Watkins Glen,watkins-glen-3,United States of America
+329,1980,1,1980-01-13,Argentina,Juan y Oscar Gálvez,buenos-aires-3,Argentina
+330,1980,2,1980-01-27,Brazil,José Carlos Pace,interlagos-1,Brazil
+331,1980,3,1980-03-01,South Africa,Kyalami,kyalami-1,South Africa
+332,1980,4,1980-03-30,United States West,Long Beach,long-beach-1,United States of America
+333,1980,5,1980-05-04,Belgium,Zolder,zolder-2,Belgium
+334,1980,6,1980-05-18,Monaco,Monaco,monaco-4,Monaco
+335,1980,7,1980-06-29,France,Paul Ricard,paul-ricard-1,France
+336,1980,8,1980-07-13,Great Britain,Brands Hatch,brands-hatch-2,United Kingdom
+337,1980,9,1980-08-10,Germany,Hockenheimring,hockenheimring-1,Germany
+338,1980,10,1980-08-17,Austria,Red Bull Ring,spielberg-2,Austria
+339,1980,11,1980-08-31,Netherlands,Zandvoort,zandvoort-4,Netherlands
+340,1980,12,1980-09-14,Italy,Enzo e Dino Ferrari,imola-1,Italy
+341,1980,13,1980-09-28,Canada,Gilles Villeneuve,montreal-2,Canada
+342,1980,14,1980-10-05,United States,Watkins Glen,watkins-glen-3,United States of America
+343,1981,1,1981-03-15,United States West,Long Beach,long-beach-1,United States of America
+344,1981,2,1981-03-29,Brazil,Nelson Piquet,jacarepagua-1,Brazil
+345,1981,3,1981-04-12,Argentina,Juan y Oscar Gálvez,buenos-aires-3,Argentina
+346,1981,4,1981-05-03,San Marino,Enzo e Dino Ferrari,imola-1,Italy
+347,1981,5,1981-05-17,Belgium,Zolder,zolder-2,Belgium
+348,1981,6,1981-05-31,Monaco,Monaco,monaco-4,Monaco
+349,1981,7,1981-06-21,Spain,Jarama,jarama-2,Spain
+350,1981,8,1981-07-05,France,Dijon-Prenois,dijon-2,France
+351,1981,9,1981-07-18,Great Britain,Silverstone,silverstone-2,United Kingdom
+352,1981,10,1981-08-02,Germany,Hockenheimring,hockenheimring-1,Germany
+353,1981,11,1981-08-16,Austria,Red Bull Ring,spielberg-2,Austria
+354,1981,12,1981-08-30,Netherlands,Zandvoort,zandvoort-4,Netherlands
+355,1981,13,1981-09-13,Italy,Monza,monza-6,Italy
+356,1981,14,1981-09-27,Canada,Gilles Villeneuve,montreal-2,Canada
+357,1981,15,1981-10-17,Caesars Palace,Caesars Palace,caesars-palace-1,United States of America
+358,1982,1,1982-01-23,South Africa,Kyalami,kyalami-1,South Africa
+359,1982,2,1982-03-21,Brazil,Nelson Piquet,jacarepagua-1,Brazil
+360,1982,3,1982-04-04,United States West,Long Beach,long-beach-2,United States of America
+361,1982,4,1982-04-25,San Marino,Enzo e Dino Ferrari,imola-1,Italy
+362,1982,5,1982-05-09,Belgium,Zolder,zolder-2,Belgium
+363,1982,6,1982-05-23,Monaco,Monaco,monaco-4,Monaco
+364,1982,7,1982-06-06,Detroit,Detroit,detroit-1,United States of America
+365,1982,8,1982-06-13,Canada,Gilles Villeneuve,montreal-2,Canada
+366,1982,9,1982-07-03,Netherlands,Zandvoort,zandvoort-4,Netherlands
+367,1982,10,1982-07-18,Great Britain,Brands Hatch,brands-hatch-2,United Kingdom
+368,1982,11,1982-07-25,France,Paul Ricard,paul-ricard-1,France
+369,1982,12,1982-08-08,Germany,Hockenheimring,hockenheimring-2,Germany
+370,1982,13,1982-08-15,Austria,Red Bull Ring,spielberg-2,Austria
+371,1982,14,1982-08-29,Switzerland,Dijon-Prenois,dijon-2,France
+372,1982,15,1982-09-12,Italy,Monza,monza-6,Italy
+373,1982,16,1982-09-25,Caesars Palace,Caesars Palace,caesars-palace-1,United States of America
+374,1983,1,1983-03-13,Brazil,Nelson Piquet,jacarepagua-1,Brazil
+375,1983,2,1983-03-27,United States West,Long Beach,long-beach-3,United States of America
+376,1983,3,1983-04-17,France,Paul Ricard,paul-ricard-1,France
+377,1983,4,1983-05-01,San Marino,Enzo e Dino Ferrari,imola-1,Italy
+378,1983,5,1983-05-15,Monaco,Monaco,monaco-4,Monaco
+379,1983,6,1983-05-22,Belgium,Spa-Francorchamps,spa-francorchamps-2,Belgium
+380,1983,7,1983-06-05,Detroit,Detroit,detroit-2,United States of America
+381,1983,8,1983-06-12,Canada,Gilles Villeneuve,montreal-2,Canada
+382,1983,9,1983-07-16,Great Britain,Silverstone,silverstone-2,United Kingdom
+383,1983,10,1983-08-07,Germany,Hockenheimring,hockenheimring-2,Germany
+384,1983,11,1983-08-14,Austria,Red Bull Ring,spielberg-2,Austria
+385,1983,12,1983-08-28,Netherlands,Zandvoort,zandvoort-4,Netherlands
+386,1983,13,1983-09-11,Italy,Monza,monza-6,Italy
+387,1983,14,1983-09-25,Europe,Brands Hatch,brands-hatch-2,United Kingdom
+388,1983,15,1983-10-15,South Africa,Kyalami,kyalami-1,South Africa
+389,1984,1,1984-03-25,Brazil,Nelson Piquet,jacarepagua-1,Brazil
+390,1984,2,1984-04-07,South Africa,Kyalami,kyalami-1,South Africa
+391,1984,3,1984-04-29,Belgium,Zolder,zolder-2,Belgium
+392,1984,4,1984-05-06,San Marino,Enzo e Dino Ferrari,imola-1,Italy
+393,1984,5,1984-05-20,France,Dijon-Prenois,dijon-2,France
+394,1984,6,1984-06-03,Monaco,Monaco,monaco-4,Monaco
+395,1984,7,1984-06-17,Canada,Gilles Villeneuve,montreal-2,Canada
+396,1984,8,1984-06-24,Detroit,Detroit,detroit-2,United States of America
+397,1984,9,1984-07-08,Dallas,Fair Park,dallas-1,United States of America
+398,1984,10,1984-07-22,Great Britain,Brands Hatch,brands-hatch-2,United Kingdom
+399,1984,11,1984-08-05,Germany,Hockenheimring,hockenheimring-2,Germany
+400,1984,12,1984-08-19,Austria,Red Bull Ring,spielberg-2,Austria
+401,1984,13,1984-08-26,Netherlands,Zandvoort,zandvoort-4,Netherlands
+402,1984,14,1984-09-09,Italy,Monza,monza-6,Italy
+403,1984,15,1984-10-07,Europe,Nürburgring,nurburgring-2,Germany
+404,1984,16,1984-10-21,Portugal,Estoril,estoril-1,Portugal
+405,1985,1,1985-04-07,Brazil,Nelson Piquet,jacarepagua-1,Brazil
+406,1985,2,1985-04-21,Portugal,Estoril,estoril-1,Portugal
+407,1985,3,1985-05-05,San Marino,Enzo e Dino Ferrari,imola-1,Italy
+408,1985,4,1985-05-19,Monaco,Monaco,monaco-4,Monaco
+409,1985,5,1985-06-16,Canada,Gilles Villeneuve,montreal-2,Canada
+410,1985,6,1985-06-23,Detroit,Detroit,detroit-2,United States of America
+411,1985,7,1985-07-07,France,Paul Ricard,paul-ricard-1,France
+412,1985,8,1985-07-21,Great Britain,Silverstone,silverstone-2,United Kingdom
+413,1985,9,1985-08-04,Germany,Nürburgring,nurburgring-2,Germany
+414,1985,10,1985-08-18,Austria,Red Bull Ring,spielberg-2,Austria
+415,1985,11,1985-08-25,Netherlands,Zandvoort,zandvoort-4,Netherlands
+416,1985,12,1985-09-08,Italy,Monza,monza-6,Italy
+417,1985,13,1985-09-15,Belgium,Spa-Francorchamps,spa-francorchamps-2,Belgium
+418,1985,14,1985-10-06,Europe,Brands Hatch,brands-hatch-2,United Kingdom
+419,1985,15,1985-10-19,South Africa,Kyalami,kyalami-1,South Africa
+420,1985,16,1985-11-03,Australia,Adelaide,adelaide-1,Australia
+421,1986,1,1986-03-23,Brazil,Nelson Piquet,jacarepagua-1,Brazil
+422,1986,2,1986-04-13,Spain,Jerez,jerez-1,Spain
+423,1986,3,1986-04-27,San Marino,Enzo e Dino Ferrari,imola-1,Italy
+424,1986,4,1986-05-11,Monaco,Monaco,monaco-5,Monaco
+425,1986,5,1986-05-25,Belgium,Spa-Francorchamps,spa-francorchamps-2,Belgium
+426,1986,6,1986-06-15,Canada,Gilles Villeneuve,montreal-2,Canada
+427,1986,7,1986-06-22,Detroit,Detroit,detroit-2,United States of America
+428,1986,8,1986-07-06,France,Paul Ricard,paul-ricard-2,France
+429,1986,9,1986-07-13,Great Britain,Brands Hatch,brands-hatch-2,United Kingdom
+430,1986,10,1986-07-27,Germany,Hockenheimring,hockenheimring-2,Germany
+431,1986,11,1986-08-10,Hungary,Hungaroring,hungaroring-1,Hungary
+432,1986,12,1986-08-17,Austria,Red Bull Ring,spielberg-2,Austria
+433,1986,13,1986-09-07,Italy,Monza,monza-6,Italy
+434,1986,14,1986-09-21,Portugal,Estoril,estoril-1,Portugal
+435,1986,15,1986-10-12,Mexico,Hermanos Rodríguez,mexico-city-2,Mexico
+436,1986,16,1986-10-26,Australia,Adelaide,adelaide-1,Australia
+437,1987,1,1987-04-12,Brazil,Nelson Piquet,jacarepagua-1,Brazil
+438,1987,2,1987-05-03,San Marino,Enzo e Dino Ferrari,imola-1,Italy
+439,1987,3,1987-05-17,Belgium,Spa-Francorchamps,spa-francorchamps-2,Belgium
+440,1987,4,1987-05-31,Monaco,Monaco,monaco-5,Monaco
+441,1987,5,1987-06-21,Detroit,Detroit,detroit-2,United States of America
+442,1987,6,1987-07-05,France,Paul Ricard,paul-ricard-2,France
+443,1987,7,1987-07-12,Great Britain,Silverstone,silverstone-3,United Kingdom
+444,1987,8,1987-07-26,Germany,Hockenheimring,hockenheimring-2,Germany
+445,1987,9,1987-08-09,Hungary,Hungaroring,hungaroring-1,Hungary
+446,1987,10,1987-08-16,Austria,Red Bull Ring,spielberg-2,Austria
+447,1987,11,1987-09-06,Italy,Monza,monza-6,Italy
+448,1987,12,1987-09-20,Portugal,Estoril,estoril-1,Portugal
+449,1987,13,1987-09-27,Spain,Jerez,jerez-1,Spain
+450,1987,14,1987-10-18,Mexico,Hermanos Rodríguez,mexico-city-2,Mexico
+451,1987,15,1987-11-01,Japan,Suzuka,suzuka-1,Japan
+452,1987,16,1987-11-15,Australia,Adelaide,adelaide-1,Australia
+453,1988,1,1988-04-03,Brazil,Nelson Piquet,jacarepagua-1,Brazil
+454,1988,2,1988-05-01,San Marino,Enzo e Dino Ferrari,imola-1,Italy
+455,1988,3,1988-05-15,Monaco,Monaco,monaco-5,Monaco
+456,1988,4,1988-05-29,Mexico,Hermanos Rodríguez,mexico-city-2,Mexico
+457,1988,5,1988-06-12,Canada,Gilles Villeneuve,montreal-3,Canada
+458,1988,6,1988-06-19,Detroit,Detroit,detroit-2,United States of America
+459,1988,7,1988-07-03,France,Paul Ricard,paul-ricard-2,France
+460,1988,8,1988-07-10,Great Britain,Silverstone,silverstone-3,United Kingdom
+461,1988,9,1988-07-24,Germany,Hockenheimring,hockenheimring-2,Germany
+462,1988,10,1988-08-07,Hungary,Hungaroring,hungaroring-1,Hungary
+463,1988,11,1988-08-28,Belgium,Spa-Francorchamps,spa-francorchamps-2,Belgium
+464,1988,12,1988-09-11,Italy,Monza,monza-6,Italy
+465,1988,13,1988-09-25,Portugal,Estoril,estoril-1,Portugal
+466,1988,14,1988-10-02,Spain,Jerez,jerez-1,Spain
+467,1988,15,1988-10-30,Japan,Suzuka,suzuka-1,Japan
+468,1988,16,1988-11-13,Australia,Adelaide,adelaide-1,Australia
+469,1989,1,1989-03-26,Brazil,Nelson Piquet,jacarepagua-1,Brazil
+470,1989,2,1989-04-23,San Marino,Enzo e Dino Ferrari,imola-1,Italy
+471,1989,3,1989-05-07,Monaco,Monaco,monaco-5,Monaco
+472,1989,4,1989-05-28,Mexico,Hermanos Rodríguez,mexico-city-2,Mexico
+473,1989,5,1989-06-04,United States,Phoenix,phoenix-1,United States of America
+474,1989,6,1989-06-18,Canada,Gilles Villeneuve,montreal-3,Canada
+475,1989,7,1989-07-09,France,Paul Ricard,paul-ricard-2,France
+476,1989,8,1989-07-16,Great Britain,Silverstone,silverstone-3,United Kingdom
+477,1989,9,1989-07-30,Germany,Hockenheimring,hockenheimring-2,Germany
+478,1989,10,1989-08-13,Hungary,Hungaroring,hungaroring-2,Hungary
+479,1989,11,1989-08-27,Belgium,Spa-Francorchamps,spa-francorchamps-2,Belgium
+480,1989,12,1989-09-10,Italy,Monza,monza-6,Italy
+481,1989,13,1989-09-24,Portugal,Estoril,estoril-1,Portugal
+482,1989,14,1989-10-01,Spain,Jerez,jerez-1,Spain
+483,1989,15,1989-10-22,Japan,Suzuka,suzuka-1,Japan
+484,1989,16,1989-11-05,Australia,Adelaide,adelaide-1,Australia
+485,1990,1,1990-03-11,United States,Phoenix,phoenix-1,United States of America
+486,1990,2,1990-03-25,Brazil,José Carlos Pace,interlagos-2,Brazil
+487,1990,3,1990-05-13,San Marino,Enzo e Dino Ferrari,imola-1,Italy
+488,1990,4,1990-05-27,Monaco,Monaco,monaco-5,Monaco
+489,1990,5,1990-06-10,Canada,Gilles Villeneuve,montreal-3,Canada
+490,1990,6,1990-06-24,Mexico,Hermanos Rodríguez,mexico-city-2,Mexico
+491,1990,7,1990-07-08,France,Paul Ricard,paul-ricard-2,France
+492,1990,8,1990-07-15,Great Britain,Silverstone,silverstone-3,United Kingdom
+493,1990,9,1990-07-29,Germany,Hockenheimring,hockenheimring-2,Germany
+494,1990,10,1990-08-12,Hungary,Hungaroring,hungaroring-2,Hungary
+495,1990,11,1990-08-26,Belgium,Spa-Francorchamps,spa-francorchamps-2,Belgium
+496,1990,12,1990-09-09,Italy,Monza,monza-6,Italy
+497,1990,13,1990-09-23,Portugal,Estoril,estoril-1,Portugal
+498,1990,14,1990-09-30,Spain,Jerez,jerez-1,Spain
+499,1990,15,1990-10-21,Japan,Suzuka,suzuka-1,Japan
+500,1990,16,1990-11-04,Australia,Adelaide,adelaide-1,Australia
+501,1991,1,1991-03-10,United States,Phoenix,phoenix-2,United States of America
+502,1991,2,1991-03-24,Brazil,José Carlos Pace,interlagos-2,Brazil
+503,1991,3,1991-04-28,San Marino,Enzo e Dino Ferrari,imola-1,Italy
+504,1991,4,1991-05-12,Monaco,Monaco,monaco-5,Monaco
+505,1991,5,1991-06-02,Canada,Gilles Villeneuve,montreal-3,Canada
+506,1991,6,1991-06-16,Mexico,Hermanos Rodríguez,mexico-city-2,Mexico
+507,1991,7,1991-07-07,France,Magny-Cours,magny-cours-1,France
+508,1991,8,1991-07-14,Great Britain,Silverstone,silverstone-4,United Kingdom
+509,1991,9,1991-07-28,Germany,Hockenheimring,hockenheimring-2,Germany
+510,1991,10,1991-08-11,Hungary,Hungaroring,hungaroring-2,Hungary
+511,1991,11,1991-08-25,Belgium,Spa-Francorchamps,spa-francorchamps-2,Belgium
+512,1991,12,1991-09-08,Italy,Monza,monza-6,Italy
+513,1991,13,1991-09-22,Portugal,Estoril,estoril-1,Portugal
+514,1991,14,1991-09-29,Spain,Catalunya,catalunya-1,Spain
+515,1991,15,1991-10-20,Japan,Suzuka,suzuka-1,Japan
+516,1991,16,1991-11-03,Australia,Adelaide,adelaide-1,Australia
+517,1992,1,1992-03-01,South Africa,Kyalami,kyalami-2,South Africa
+518,1992,2,1992-03-22,Mexico,Hermanos Rodríguez,mexico-city-2,Mexico
+519,1992,3,1992-04-05,Brazil,José Carlos Pace,interlagos-2,Brazil
+520,1992,4,1992-05-03,Spain,Catalunya,catalunya-1,Spain
+521,1992,5,1992-05-17,San Marino,Enzo e Dino Ferrari,imola-1,Italy
+522,1992,6,1992-05-31,Monaco,Monaco,monaco-5,Monaco
+523,1992,7,1992-06-14,Canada,Gilles Villeneuve,montreal-3,Canada
+524,1992,8,1992-07-05,France,Magny-Cours,magny-cours-2,France
+525,1992,9,1992-07-12,Great Britain,Silverstone,silverstone-4,United Kingdom
+526,1992,10,1992-07-26,Germany,Hockenheimring,hockenheimring-3,Germany
+527,1992,11,1992-08-16,Hungary,Hungaroring,hungaroring-2,Hungary
+528,1992,12,1992-08-30,Belgium,Spa-Francorchamps,spa-francorchamps-2,Belgium
+529,1992,13,1992-09-13,Italy,Monza,monza-6,Italy
+530,1992,14,1992-09-27,Portugal,Estoril,estoril-1,Portugal
+531,1992,15,1992-10-25,Japan,Suzuka,suzuka-1,Japan
+532,1992,16,1992-11-08,Australia,Adelaide,adelaide-1,Australia
+533,1993,1,1993-03-14,South Africa,Kyalami,kyalami-2,South Africa
+534,1993,2,1993-03-28,Brazil,José Carlos Pace,interlagos-2,Brazil
+535,1993,3,1993-04-11,Europe,Donington Park,donington-1,United Kingdom
+536,1993,4,1993-04-25,San Marino,Enzo e Dino Ferrari,imola-1,Italy
+537,1993,5,1993-05-09,Spain,Catalunya,catalunya-1,Spain
+538,1993,6,1993-05-23,Monaco,Monaco,monaco-5,Monaco
+539,1993,7,1993-06-13,Canada,Gilles Villeneuve,montreal-3,Canada
+540,1993,8,1993-07-04,France,Magny-Cours,magny-cours-2,France
+541,1993,9,1993-07-11,Great Britain,Silverstone,silverstone-4,United Kingdom
+542,1993,10,1993-07-25,Germany,Hockenheimring,hockenheimring-3,Germany
+543,1993,11,1993-08-15,Hungary,Hungaroring,hungaroring-2,Hungary
+544,1993,12,1993-08-29,Belgium,Spa-Francorchamps,spa-francorchamps-2,Belgium
+545,1993,13,1993-09-12,Italy,Monza,monza-6,Italy
+546,1993,14,1993-09-26,Portugal,Estoril,estoril-1,Portugal
+547,1993,15,1993-10-24,Japan,Suzuka,suzuka-1,Japan
+548,1993,16,1993-11-07,Australia,Adelaide,adelaide-1,Australia
+549,1994,1,1994-03-27,Brazil,José Carlos Pace,interlagos-2,Brazil
+550,1994,2,1994-04-17,Pacific,Aida,aida-1,Japan
+551,1994,3,1994-05-01,San Marino,Enzo e Dino Ferrari,imola-1,Italy
+552,1994,4,1994-05-15,Monaco,Monaco,monaco-5,Monaco
+553,1994,5,1994-05-29,Spain,Catalunya,catalunya-1,Spain
+554,1994,6,1994-06-12,Canada,Gilles Villeneuve,montreal-4,Canada
+555,1994,7,1994-07-03,France,Magny-Cours,magny-cours-2,France
+556,1994,8,1994-07-10,Great Britain,Silverstone,silverstone-5,United Kingdom
+557,1994,9,1994-07-31,Germany,Hockenheimring,hockenheimring-3,Germany
+558,1994,10,1994-08-14,Hungary,Hungaroring,hungaroring-2,Hungary
+559,1994,11,1994-08-28,Belgium,Spa-Francorchamps,spa-francorchamps-2,Belgium
+560,1994,12,1994-09-11,Italy,Monza,monza-6,Italy
+561,1994,13,1994-09-25,Portugal,Estoril,estoril-2,Portugal
+562,1994,14,1994-10-16,Europe,Jerez,jerez-2,Spain
+563,1994,15,1994-11-06,Japan,Suzuka,suzuka-1,Japan
+564,1994,16,1994-11-13,Australia,Adelaide,adelaide-1,Australia
+565,1995,1,1995-03-26,Brazil,José Carlos Pace,interlagos-2,Brazil
+566,1995,2,1995-04-09,Argentina,Juan y Oscar Gálvez,buenos-aires-4,Argentina
+567,1995,3,1995-04-30,San Marino,Enzo e Dino Ferrari,imola-2,Italy
+568,1995,4,1995-05-14,Spain,Catalunya,catalunya-2,Spain
+569,1995,5,1995-05-28,Monaco,Monaco,monaco-5,Monaco
+570,1995,6,1995-06-11,Canada,Gilles Villeneuve,montreal-4,Canada
+571,1995,7,1995-07-02,France,Magny-Cours,magny-cours-2,France
+572,1995,8,1995-07-16,Great Britain,Silverstone,silverstone-5,United Kingdom
+573,1995,9,1995-07-30,Germany,Hockenheimring,hockenheimring-3,Germany
+574,1995,10,1995-08-13,Hungary,Hungaroring,hungaroring-2,Hungary
+575,1995,11,1995-08-27,Belgium,Spa-Francorchamps,spa-francorchamps-2,Belgium
+576,1995,12,1995-09-10,Italy,Monza,monza-6,Italy
+577,1995,13,1995-09-24,Portugal,Estoril,estoril-2,Portugal
+578,1995,14,1995-10-01,Europe,Nürburgring,nurburgring-3,Germany
+579,1995,15,1995-10-22,Pacific,Aida,aida-1,Japan
+580,1995,16,1995-10-29,Japan,Suzuka,suzuka-1,Japan
+581,1995,17,1995-11-12,Australia,Adelaide,adelaide-1,Australia
+582,1996,1,1996-03-10,Australia,Albert Park,melbourne-1,Australia
+583,1996,2,1996-03-31,Brazil,José Carlos Pace,interlagos-2,Brazil
+584,1996,3,1996-04-07,Argentina,Juan y Oscar Gálvez,buenos-aires-4,Argentina
+585,1996,4,1996-04-28,Europe,Nürburgring,nurburgring-3,Germany
+586,1996,5,1996-05-05,San Marino,Enzo e Dino Ferrari,imola-2,Italy
+587,1996,6,1996-05-19,Monaco,Monaco,monaco-5,Monaco
+588,1996,7,1996-06-02,Spain,Catalunya,catalunya-2,Spain
+589,1996,8,1996-06-16,Canada,Gilles Villeneuve,montreal-5,Canada
+590,1996,9,1996-06-30,France,Magny-Cours,magny-cours-2,France
+591,1996,10,1996-07-14,Great Britain,Silverstone,silverstone-6,United Kingdom
+592,1996,11,1996-07-28,Germany,Hockenheimring,hockenheimring-3,Germany
+593,1996,12,1996-08-11,Hungary,Hungaroring,hungaroring-2,Hungary
+594,1996,13,1996-08-25,Belgium,Spa-Francorchamps,spa-francorchamps-2,Belgium
+595,1996,14,1996-09-08,Italy,Monza,monza-6,Italy
+596,1996,15,1996-09-22,Portugal,Estoril,estoril-2,Portugal
+597,1996,16,1996-10-13,Japan,Suzuka,suzuka-1,Japan
+598,1997,1,1997-03-09,Australia,Albert Park,melbourne-1,Australia
+599,1997,2,1997-03-30,Brazil,José Carlos Pace,interlagos-2,Brazil
+600,1997,3,1997-04-13,Argentina,Juan y Oscar Gálvez,buenos-aires-4,Argentina
+601,1997,4,1997-04-27,San Marino,Enzo e Dino Ferrari,imola-2,Italy
+602,1997,5,1997-05-11,Monaco,Monaco,monaco-5,Monaco
+603,1997,6,1997-05-25,Spain,Catalunya,catalunya-2,Spain
+604,1997,7,1997-06-15,Canada,Gilles Villeneuve,montreal-5,Canada
+605,1997,8,1997-06-29,France,Magny-Cours,magny-cours-2,France
+606,1997,9,1997-07-13,Great Britain,Silverstone,silverstone-7,United Kingdom
+607,1997,10,1997-07-27,Germany,Hockenheimring,hockenheimring-3,Germany
+608,1997,11,1997-08-10,Hungary,Hungaroring,hungaroring-2,Hungary
+609,1997,12,1997-08-24,Belgium,Spa-Francorchamps,spa-francorchamps-2,Belgium
+610,1997,13,1997-09-07,Italy,Monza,monza-6,Italy
+611,1997,14,1997-09-21,Austria,Red Bull Ring,spielberg-3,Austria
+612,1997,15,1997-09-28,Luxembourg,Nürburgring,nurburgring-3,Germany
+613,1997,16,1997-10-12,Japan,Suzuka,suzuka-1,Japan
+614,1997,17,1997-10-26,Europe,Jerez,jerez-2,Spain
+615,1998,1,1998-03-08,Australia,Albert Park,melbourne-1,Australia
+616,1998,2,1998-03-29,Brazil,José Carlos Pace,interlagos-2,Brazil
+617,1998,3,1998-04-12,Argentina,Juan y Oscar Gálvez,buenos-aires-4,Argentina
+618,1998,4,1998-04-26,San Marino,Enzo e Dino Ferrari,imola-2,Italy
+619,1998,5,1998-05-10,Spain,Catalunya,catalunya-2,Spain
+620,1998,6,1998-05-24,Monaco,Monaco,monaco-5,Monaco
+621,1998,7,1998-06-07,Canada,Gilles Villeneuve,montreal-5,Canada
+622,1998,8,1998-06-28,France,Magny-Cours,magny-cours-2,France
+623,1998,9,1998-07-12,Great Britain,Silverstone,silverstone-7,United Kingdom
+624,1998,10,1998-07-26,Austria,Red Bull Ring,spielberg-3,Austria
+625,1998,11,1998-08-02,Germany,Hockenheimring,hockenheimring-3,Germany
+626,1998,12,1998-08-16,Hungary,Hungaroring,hungaroring-2,Hungary
+627,1998,13,1998-08-30,Belgium,Spa-Francorchamps,spa-francorchamps-2,Belgium
+628,1998,14,1998-09-13,Italy,Monza,monza-6,Italy
+629,1998,15,1998-09-27,Luxembourg,Nürburgring,nurburgring-3,Germany
+630,1998,16,1998-11-01,Japan,Suzuka,suzuka-1,Japan
+631,1999,1,1999-03-07,Australia,Albert Park,melbourne-1,Australia
+632,1999,2,1999-04-11,Brazil,José Carlos Pace,interlagos-2,Brazil
+633,1999,3,1999-05-02,San Marino,Enzo e Dino Ferrari,imola-2,Italy
+634,1999,4,1999-05-16,Monaco,Monaco,monaco-5,Monaco
+635,1999,5,1999-05-30,Spain,Catalunya,catalunya-2,Spain
+636,1999,6,1999-06-13,Canada,Gilles Villeneuve,montreal-5,Canada
+637,1999,7,1999-06-27,France,Magny-Cours,magny-cours-2,France
+638,1999,8,1999-07-11,Great Britain,Silverstone,silverstone-7,United Kingdom
+639,1999,9,1999-07-25,Austria,Red Bull Ring,spielberg-3,Austria
+640,1999,10,1999-08-01,Germany,Hockenheimring,hockenheimring-3,Germany
+641,1999,11,1999-08-15,Hungary,Hungaroring,hungaroring-2,Hungary
+642,1999,12,1999-08-29,Belgium,Spa-Francorchamps,spa-francorchamps-2,Belgium
+643,1999,13,1999-09-12,Italy,Monza,monza-6,Italy
+644,1999,14,1999-09-26,Europe,Nürburgring,nurburgring-3,Germany
+645,1999,15,1999-10-17,Malaysia,Sepang,sepang-1,Malaysia
+646,1999,16,1999-10-31,Japan,Suzuka,suzuka-1,Japan
+647,2000,1,2000-03-12,Australia,Albert Park,melbourne-1,Australia
+648,2000,2,2000-03-26,Brazil,José Carlos Pace,interlagos-2,Brazil
+649,2000,3,2000-04-09,San Marino,Enzo e Dino Ferrari,imola-2,Italy
+650,2000,4,2000-04-23,Great Britain,Silverstone,silverstone-7,United Kingdom
+651,2000,5,2000-05-07,Spain,Catalunya,catalunya-2,Spain
+652,2000,6,2000-05-21,Europe,Nürburgring,nurburgring-3,Germany
+653,2000,7,2000-06-04,Monaco,Monaco,monaco-5,Monaco
+654,2000,8,2000-06-18,Canada,Gilles Villeneuve,montreal-5,Canada
+655,2000,9,2000-07-02,France,Magny-Cours,magny-cours-2,France
+656,2000,10,2000-07-16,Austria,Red Bull Ring,spielberg-3,Austria
+657,2000,11,2000-07-30,Germany,Hockenheimring,hockenheimring-3,Germany
+658,2000,12,2000-08-13,Hungary,Hungaroring,hungaroring-2,Hungary
+659,2000,13,2000-08-27,Belgium,Spa-Francorchamps,spa-francorchamps-2,Belgium
+660,2000,14,2000-09-10,Italy,Monza,monza-7,Italy
+661,2000,15,2000-09-24,United States,Indianapolis,indianapolis-2,United States of America
+662,2000,16,2000-10-08,Japan,Suzuka,suzuka-1,Japan
+663,2000,17,2000-10-22,Malaysia,Sepang,sepang-1,Malaysia
+664,2001,1,2001-03-04,Australia,Albert Park,melbourne-1,Australia
+665,2001,2,2001-03-18,Malaysia,Sepang,sepang-1,Malaysia
+666,2001,3,2001-04-01,Brazil,José Carlos Pace,interlagos-2,Brazil
+667,2001,4,2001-04-15,San Marino,Enzo e Dino Ferrari,imola-2,Italy
+668,2001,5,2001-04-29,Spain,Catalunya,catalunya-2,Spain
+669,2001,6,2001-05-13,Austria,Red Bull Ring,spielberg-3,Austria
+670,2001,7,2001-05-27,Monaco,Monaco,monaco-5,Monaco
+671,2001,8,2001-06-10,Canada,Gilles Villeneuve,montreal-5,Canada
+672,2001,9,2001-06-24,Europe,Nürburgring,nurburgring-3,Germany
+673,2001,10,2001-07-01,France,Magny-Cours,magny-cours-2,France
+674,2001,11,2001-07-15,Great Britain,Silverstone,silverstone-7,United Kingdom
+675,2001,12,2001-07-29,Germany,Hockenheimring,hockenheimring-3,Germany
+676,2001,13,2001-08-19,Hungary,Hungaroring,hungaroring-2,Hungary
+677,2001,14,2001-09-02,Belgium,Spa-Francorchamps,spa-francorchamps-2,Belgium
+678,2001,15,2001-09-16,Italy,Monza,monza-7,Italy
+679,2001,16,2001-09-30,United States,Indianapolis,indianapolis-2,United States of America
+680,2001,17,2001-10-14,Japan,Suzuka,suzuka-1,Japan
+681,2002,1,2002-03-03,Australia,Albert Park,melbourne-1,Australia
+682,2002,2,2002-03-17,Malaysia,Sepang,sepang-1,Malaysia
+683,2002,3,2002-03-31,Brazil,José Carlos Pace,interlagos-2,Brazil
+684,2002,4,2002-04-14,San Marino,Enzo e Dino Ferrari,imola-2,Italy
+685,2002,5,2002-04-28,Spain,Catalunya,catalunya-2,Spain
+686,2002,6,2002-05-12,Austria,Red Bull Ring,spielberg-3,Austria
+687,2002,7,2002-05-26,Monaco,Monaco,monaco-5,Monaco
+688,2002,8,2002-06-09,Canada,Gilles Villeneuve,montreal-6,Canada
+689,2002,9,2002-06-23,Europe,Nürburgring,nurburgring-4,Germany
+690,2002,10,2002-07-07,Great Britain,Silverstone,silverstone-7,United Kingdom
+691,2002,11,2002-07-21,France,Magny-Cours,magny-cours-2,France
+692,2002,12,2002-07-28,Germany,Hockenheimring,hockenheimring-4,Germany
+693,2002,13,2002-08-18,Hungary,Hungaroring,hungaroring-2,Hungary
+694,2002,14,2002-09-01,Belgium,Spa-Francorchamps,spa-francorchamps-2,Belgium
+695,2002,15,2002-09-15,Italy,Monza,monza-7,Italy
+696,2002,16,2002-09-29,United States,Indianapolis,indianapolis-2,United States of America
+697,2002,17,2002-10-13,Japan,Suzuka,suzuka-1,Japan
+698,2003,1,2003-03-09,Australia,Albert Park,melbourne-1,Australia
+699,2003,2,2003-03-23,Malaysia,Sepang,sepang-1,Malaysia
+700,2003,3,2003-04-06,Brazil,José Carlos Pace,interlagos-2,Brazil
+701,2003,4,2003-04-20,San Marino,Enzo e Dino Ferrari,imola-2,Italy
+702,2003,5,2003-05-04,Spain,Catalunya,catalunya-2,Spain
+703,2003,6,2003-05-18,Austria,Red Bull Ring,spielberg-3,Austria
+704,2003,7,2003-06-01,Monaco,Monaco,monaco-6,Monaco
+705,2003,8,2003-06-15,Canada,Gilles Villeneuve,montreal-6,Canada
+706,2003,9,2003-06-29,Europe,Nürburgring,nurburgring-4,Germany
+707,2003,10,2003-07-06,France,Magny-Cours,magny-cours-3,France
+708,2003,11,2003-07-20,Great Britain,Silverstone,silverstone-7,United Kingdom
+709,2003,12,2003-08-03,Germany,Hockenheimring,hockenheimring-4,Germany
+710,2003,13,2003-08-24,Hungary,Hungaroring,hungaroring-3,Hungary
+711,2003,14,2003-09-14,Italy,Monza,monza-7,Italy
+712,2003,15,2003-09-28,United States,Indianapolis,indianapolis-2,United States of America
+713,2003,16,2003-10-12,Japan,Suzuka,suzuka-2,Japan
+714,2004,1,2004-03-07,Australia,Albert Park,melbourne-1,Australia
+715,2004,2,2004-03-21,Malaysia,Sepang,sepang-1,Malaysia
+716,2004,3,2004-04-04,Bahrain,Bahrain,bahrain-1,Bahrain
+717,2004,4,2004-04-25,San Marino,Enzo e Dino Ferrari,imola-2,Italy
+718,2004,5,2004-05-09,Spain,Catalunya,catalunya-3,Spain
+719,2004,6,2004-05-23,Monaco,Monaco,monaco-6,Monaco
+720,2004,7,2004-05-30,Europe,Nürburgring,nurburgring-4,Germany
+721,2004,8,2004-06-13,Canada,Gilles Villeneuve,montreal-6,Canada
+722,2004,9,2004-06-20,United States,Indianapolis,indianapolis-2,United States of America
+723,2004,10,2004-07-04,France,Magny-Cours,magny-cours-3,France
+724,2004,11,2004-07-11,Great Britain,Silverstone,silverstone-7,United Kingdom
+725,2004,12,2004-07-25,Germany,Hockenheimring,hockenheimring-4,Germany
+726,2004,13,2004-08-15,Hungary,Hungaroring,hungaroring-3,Hungary
+727,2004,14,2004-08-29,Belgium,Spa-Francorchamps,spa-francorchamps-3,Belgium
+728,2004,15,2004-09-12,Italy,Monza,monza-7,Italy
+729,2004,16,2004-09-26,China,Shanghai,shanghai-1,China
+730,2004,17,2004-10-10,Japan,Suzuka,suzuka-2,Japan
+731,2004,18,2004-10-24,Brazil,José Carlos Pace,interlagos-2,Brazil
+732,2005,1,2005-03-06,Australia,Albert Park,melbourne-1,Australia
+733,2005,2,2005-03-20,Malaysia,Sepang,sepang-1,Malaysia
+734,2005,3,2005-04-03,Bahrain,Bahrain,bahrain-1,Bahrain
+735,2005,4,2005-04-24,San Marino,Enzo e Dino Ferrari,imola-2,Italy
+736,2005,5,2005-05-08,Spain,Catalunya,catalunya-3,Spain
+737,2005,6,2005-05-22,Monaco,Monaco,monaco-6,Monaco
+738,2005,7,2005-05-29,Europe,Nürburgring,nurburgring-4,Germany
+739,2005,8,2005-06-12,Canada,Gilles Villeneuve,montreal-6,Canada
+740,2005,9,2005-06-19,United States,Indianapolis,indianapolis-2,United States of America
+741,2005,10,2005-07-03,France,Magny-Cours,magny-cours-3,France
+742,2005,11,2005-07-10,Great Britain,Silverstone,silverstone-7,United Kingdom
+743,2005,12,2005-07-24,Germany,Hockenheimring,hockenheimring-4,Germany
+744,2005,13,2005-07-31,Hungary,Hungaroring,hungaroring-3,Hungary
+745,2005,14,2005-08-21,Turkey,İstanbul Park,istanbul-1,Turkey
+746,2005,15,2005-09-04,Italy,Monza,monza-7,Italy
+747,2005,16,2005-09-11,Belgium,Spa-Francorchamps,spa-francorchamps-3,Belgium
+748,2005,17,2005-09-25,Brazil,José Carlos Pace,interlagos-2,Brazil
+749,2005,18,2005-10-09,Japan,Suzuka,suzuka-2,Japan
+750,2005,19,2005-10-16,China,Shanghai,shanghai-1,China
+751,2006,1,2006-03-12,Bahrain,Bahrain,bahrain-1,Bahrain
+752,2006,2,2006-03-19,Malaysia,Sepang,sepang-1,Malaysia
+753,2006,3,2006-04-02,Australia,Albert Park,melbourne-1,Australia
+754,2006,4,2006-04-23,San Marino,Enzo e Dino Ferrari,imola-2,Italy
+755,2006,5,2006-05-07,Europe,Nürburgring,nurburgring-4,Germany
+756,2006,6,2006-05-14,Spain,Catalunya,catalunya-3,Spain
+757,2006,7,2006-05-28,Monaco,Monaco,monaco-6,Monaco
+758,2006,8,2006-06-11,Great Britain,Silverstone,silverstone-7,United Kingdom
+759,2006,9,2006-06-25,Canada,Gilles Villeneuve,montreal-6,Canada
+760,2006,10,2006-07-02,United States,Indianapolis,indianapolis-2,United States of America
+761,2006,11,2006-07-16,France,Magny-Cours,magny-cours-3,France
+762,2006,12,2006-07-30,Germany,Hockenheimring,hockenheimring-4,Germany
+763,2006,13,2006-08-06,Hungary,Hungaroring,hungaroring-3,Hungary
+764,2006,14,2006-08-27,Turkey,İstanbul Park,istanbul-1,Turkey
+765,2006,15,2006-09-10,Italy,Monza,monza-7,Italy
+766,2006,16,2006-10-01,China,Shanghai,shanghai-1,China
+767,2006,17,2006-10-08,Japan,Suzuka,suzuka-2,Japan
+768,2006,18,2006-10-22,Brazil,José Carlos Pace,interlagos-2,Brazil
+769,2007,1,2007-03-18,Australia,Albert Park,melbourne-1,Australia
+770,2007,2,2007-04-08,Malaysia,Sepang,sepang-1,Malaysia
+771,2007,3,2007-04-15,Bahrain,Bahrain,bahrain-1,Bahrain
+772,2007,4,2007-05-13,Spain,Catalunya,catalunya-4,Spain
+773,2007,5,2007-05-27,Monaco,Monaco,monaco-6,Monaco
+774,2007,6,2007-06-10,Canada,Gilles Villeneuve,montreal-6,Canada
+775,2007,7,2007-06-17,United States,Indianapolis,indianapolis-2,United States of America
+776,2007,8,2007-07-01,France,Magny-Cours,magny-cours-3,France
+777,2007,9,2007-07-08,Great Britain,Silverstone,silverstone-7,United Kingdom
+778,2007,10,2007-07-22,Europe,Nürburgring,nurburgring-4,Germany
+779,2007,11,2007-08-05,Hungary,Hungaroring,hungaroring-3,Hungary
+780,2007,12,2007-08-26,Turkey,İstanbul Park,istanbul-1,Turkey
+781,2007,13,2007-09-09,Italy,Monza,monza-7,Italy
+782,2007,14,2007-09-16,Belgium,Spa-Francorchamps,spa-francorchamps-4,Belgium
+783,2007,15,2007-09-30,Japan,Fuji,fuji-2,Japan
+784,2007,16,2007-10-07,China,Shanghai,shanghai-1,China
+785,2007,17,2007-10-21,Brazil,José Carlos Pace,interlagos-2,Brazil
+786,2008,1,2008-03-16,Australia,Albert Park,melbourne-1,Australia
+787,2008,2,2008-03-23,Malaysia,Sepang,sepang-1,Malaysia
+788,2008,3,2008-04-06,Bahrain,Bahrain,bahrain-1,Bahrain
+789,2008,4,2008-04-27,Spain,Catalunya,catalunya-4,Spain
+790,2008,5,2008-05-11,Turkey,İstanbul Park,istanbul-1,Turkey
+791,2008,6,2008-05-25,Monaco,Monaco,monaco-6,Monaco
+792,2008,7,2008-06-08,Canada,Gilles Villeneuve,montreal-6,Canada
+793,2008,8,2008-06-22,France,Magny-Cours,magny-cours-3,France
+794,2008,9,2008-07-06,Great Britain,Silverstone,silverstone-7,United Kingdom
+795,2008,10,2008-07-20,Germany,Hockenheimring,hockenheimring-4,Germany
+796,2008,11,2008-08-03,Hungary,Hungaroring,hungaroring-3,Hungary
+797,2008,12,2008-08-24,Europe,Valencia,valencia-1,Spain
+798,2008,13,2008-09-07,Belgium,Spa-Francorchamps,spa-francorchamps-4,Belgium
+799,2008,14,2008-09-14,Italy,Monza,monza-7,Italy
+800,2008,15,2008-09-28,Singapore,Marina Bay,marina-bay-1,Singapore
+801,2008,16,2008-10-12,Japan,Fuji,fuji-2,Japan
+802,2008,17,2008-10-19,China,Shanghai,shanghai-1,China
+803,2008,18,2008-11-02,Brazil,José Carlos Pace,interlagos-2,Brazil
+804,2009,1,2009-03-29,Australia,Albert Park,melbourne-1,Australia
+805,2009,2,2009-04-05,Malaysia,Sepang,sepang-1,Malaysia
+806,2009,3,2009-04-19,China,Shanghai,shanghai-1,China
+807,2009,4,2009-04-26,Bahrain,Bahrain,bahrain-1,Bahrain
+808,2009,5,2009-05-10,Spain,Catalunya,catalunya-4,Spain
+809,2009,6,2009-05-24,Monaco,Monaco,monaco-6,Monaco
+810,2009,7,2009-06-07,Turkey,İstanbul Park,istanbul-1,Turkey
+811,2009,8,2009-06-21,Great Britain,Silverstone,silverstone-7,United Kingdom
+812,2009,9,2009-07-12,Germany,Nürburgring,nurburgring-4,Germany
+813,2009,10,2009-07-26,Hungary,Hungaroring,hungaroring-3,Hungary
+814,2009,11,2009-08-23,Europe,Valencia,valencia-1,Spain
+815,2009,12,2009-08-30,Belgium,Spa-Francorchamps,spa-francorchamps-4,Belgium
+816,2009,13,2009-09-13,Italy,Monza,monza-7,Italy
+817,2009,14,2009-09-27,Singapore,Marina Bay,marina-bay-1,Singapore
+818,2009,15,2009-10-04,Japan,Suzuka,suzuka-2,Japan
+819,2009,16,2009-10-18,Brazil,José Carlos Pace,interlagos-2,Brazil
+820,2009,17,2009-11-01,Abu Dhabi,Yas Marina,yas-marina-1,United Arab Emirates
+821,2010,1,2010-03-14,Bahrain,Bahrain,bahrain-2,Bahrain
+822,2010,2,2010-03-28,Australia,Albert Park,melbourne-1,Australia
+823,2010,3,2010-04-04,Malaysia,Sepang,sepang-1,Malaysia
+824,2010,4,2010-04-18,China,Shanghai,shanghai-1,China
+825,2010,5,2010-05-09,Spain,Catalunya,catalunya-4,Spain
+826,2010,6,2010-05-16,Monaco,Monaco,monaco-6,Monaco
+827,2010,7,2010-05-30,Turkey,İstanbul Park,istanbul-1,Turkey
+828,2010,8,2010-06-13,Canada,Gilles Villeneuve,montreal-6,Canada
+829,2010,9,2010-06-27,Europe,Valencia,valencia-1,Spain
+830,2010,10,2010-07-11,Great Britain,Silverstone,silverstone-8,United Kingdom
+831,2010,11,2010-07-25,Germany,Hockenheimring,hockenheimring-4,Germany
+832,2010,12,2010-08-01,Hungary,Hungaroring,hungaroring-3,Hungary
+833,2010,13,2010-08-29,Belgium,Spa-Francorchamps,spa-francorchamps-4,Belgium
+834,2010,14,2010-09-12,Italy,Monza,monza-7,Italy
+835,2010,15,2010-09-26,Singapore,Marina Bay,marina-bay-1,Singapore
+836,2010,16,2010-10-10,Japan,Suzuka,suzuka-2,Japan
+837,2010,17,2010-10-24,Korea,Korea,yeongam-1,South Korea
+838,2010,18,2010-11-07,Brazil,José Carlos Pace,interlagos-2,Brazil
+839,2010,19,2010-11-14,Abu Dhabi,Yas Marina,yas-marina-1,United Arab Emirates
+840,2011,1,2011-03-27,Australia,Albert Park,melbourne-1,Australia
+841,2011,2,2011-04-10,Malaysia,Sepang,sepang-1,Malaysia
+842,2011,3,2011-04-17,China,Shanghai,shanghai-1,China
+843,2011,4,2011-05-08,Turkey,İstanbul Park,istanbul-1,Turkey
+844,2011,5,2011-05-22,Spain,Catalunya,catalunya-4,Spain
+845,2011,6,2011-05-29,Monaco,Monaco,monaco-6,Monaco
+846,2011,7,2011-06-12,Canada,Gilles Villeneuve,montreal-6,Canada
+847,2011,8,2011-06-26,Europe,Valencia,valencia-1,Spain
+848,2011,9,2011-07-10,Great Britain,Silverstone,silverstone-8,United Kingdom
+849,2011,10,2011-07-24,Germany,Nürburgring,nurburgring-4,Germany
+850,2011,11,2011-07-31,Hungary,Hungaroring,hungaroring-3,Hungary
+851,2011,12,2011-08-28,Belgium,Spa-Francorchamps,spa-francorchamps-4,Belgium
+852,2011,13,2011-09-11,Italy,Monza,monza-7,Italy
+853,2011,14,2011-09-25,Singapore,Marina Bay,marina-bay-1,Singapore
+854,2011,15,2011-10-09,Japan,Suzuka,suzuka-2,Japan
+855,2011,16,2011-10-16,Korea,Korea,yeongam-1,South Korea
+856,2011,17,2011-10-30,India,Buddh,buddh-1,India
+857,2011,18,2011-11-13,Abu Dhabi,Yas Marina,yas-marina-1,United Arab Emirates
+858,2011,19,2011-11-27,Brazil,José Carlos Pace,interlagos-2,Brazil
+859,2012,1,2012-03-18,Australia,Albert Park,melbourne-1,Australia
+860,2012,2,2012-03-25,Malaysia,Sepang,sepang-1,Malaysia
+861,2012,3,2012-04-15,China,Shanghai,shanghai-1,China
+862,2012,4,2012-04-22,Bahrain,Bahrain,bahrain-1,Bahrain
+863,2012,5,2012-05-13,Spain,Catalunya,catalunya-4,Spain
+864,2012,6,2012-05-27,Monaco,Monaco,monaco-6,Monaco
+865,2012,7,2012-06-10,Canada,Gilles Villeneuve,montreal-6,Canada
+866,2012,8,2012-06-24,Europe,Valencia,valencia-1,Spain
+867,2012,9,2012-07-08,Great Britain,Silverstone,silverstone-8,United Kingdom
+868,2012,10,2012-07-22,Germany,Hockenheimring,hockenheimring-4,Germany
+869,2012,11,2012-07-29,Hungary,Hungaroring,hungaroring-3,Hungary
+870,2012,12,2012-09-02,Belgium,Spa-Francorchamps,spa-francorchamps-4,Belgium
+871,2012,13,2012-09-09,Italy,Monza,monza-7,Italy
+872,2012,14,2012-09-23,Singapore,Marina Bay,marina-bay-1,Singapore
+873,2012,15,2012-10-07,Japan,Suzuka,suzuka-2,Japan
+874,2012,16,2012-10-14,Korea,Korea,yeongam-1,South Korea
+875,2012,17,2012-10-28,India,Buddh,buddh-1,India
+876,2012,18,2012-11-04,Abu Dhabi,Yas Marina,yas-marina-1,United Arab Emirates
+877,2012,19,2012-11-18,United States,Americas,austin-1,United States of America
+878,2012,20,2012-11-25,Brazil,José Carlos Pace,interlagos-2,Brazil
+879,2013,1,2013-03-17,Australia,Albert Park,melbourne-1,Australia
+880,2013,2,2013-03-24,Malaysia,Sepang,sepang-1,Malaysia
+881,2013,3,2013-04-14,China,Shanghai,shanghai-1,China
+882,2013,4,2013-04-21,Bahrain,Bahrain,bahrain-1,Bahrain
+883,2013,5,2013-05-12,Spain,Catalunya,catalunya-4,Spain
+884,2013,6,2013-05-26,Monaco,Monaco,monaco-6,Monaco
+885,2013,7,2013-06-09,Canada,Gilles Villeneuve,montreal-6,Canada
+886,2013,8,2013-06-30,Great Britain,Silverstone,silverstone-8,United Kingdom
+887,2013,9,2013-07-07,Germany,Nürburgring,nurburgring-4,Germany
+888,2013,10,2013-07-28,Hungary,Hungaroring,hungaroring-3,Hungary
+889,2013,11,2013-08-25,Belgium,Spa-Francorchamps,spa-francorchamps-4,Belgium
+890,2013,12,2013-09-08,Italy,Monza,monza-7,Italy
+891,2013,13,2013-09-22,Singapore,Marina Bay,marina-bay-2,Singapore
+892,2013,14,2013-10-06,Korea,Korea,yeongam-1,South Korea
+893,2013,15,2013-10-13,Japan,Suzuka,suzuka-2,Japan
+894,2013,16,2013-10-27,India,Buddh,buddh-1,India
+895,2013,17,2013-11-03,Abu Dhabi,Yas Marina,yas-marina-1,United Arab Emirates
+896,2013,18,2013-11-17,United States,Americas,austin-1,United States of America
+897,2013,19,2013-11-24,Brazil,José Carlos Pace,interlagos-2,Brazil
+898,2014,1,2014-03-16,Australia,Albert Park,melbourne-1,Australia
+899,2014,2,2014-03-30,Malaysia,Sepang,sepang-1,Malaysia
+900,2014,3,2014-04-06,Bahrain,Bahrain,bahrain-1,Bahrain
+901,2014,4,2014-04-20,China,Shanghai,shanghai-1,China
+902,2014,5,2014-05-11,Spain,Catalunya,catalunya-4,Spain
+903,2014,6,2014-05-25,Monaco,Monaco,monaco-6,Monaco
+904,2014,7,2014-06-08,Canada,Gilles Villeneuve,montreal-6,Canada
+905,2014,8,2014-06-22,Austria,Red Bull Ring,spielberg-3,Austria
+906,2014,9,2014-07-06,Great Britain,Silverstone,silverstone-8,United Kingdom
+907,2014,10,2014-07-20,Germany,Hockenheimring,hockenheimring-4,Germany
+908,2014,11,2014-07-27,Hungary,Hungaroring,hungaroring-3,Hungary
+909,2014,12,2014-08-24,Belgium,Spa-Francorchamps,spa-francorchamps-4,Belgium
+910,2014,13,2014-09-07,Italy,Monza,monza-7,Italy
+911,2014,14,2014-09-21,Singapore,Marina Bay,marina-bay-2,Singapore
+912,2014,15,2014-10-05,Japan,Suzuka,suzuka-2,Japan
+913,2014,16,2014-10-12,Russia,Sirius,sirius-1,Russia
+914,2014,17,2014-11-02,United States,Americas,austin-1,United States of America
+915,2014,18,2014-11-09,Brazil,José Carlos Pace,interlagos-2,Brazil
+916,2014,19,2014-11-23,Abu Dhabi,Yas Marina,yas-marina-1,United Arab Emirates
+917,2015,1,2015-03-15,Australia,Albert Park,melbourne-1,Australia
+918,2015,2,2015-03-29,Malaysia,Sepang,sepang-1,Malaysia
+919,2015,3,2015-04-12,China,Shanghai,shanghai-1,China
+920,2015,4,2015-04-19,Bahrain,Bahrain,bahrain-1,Bahrain
+921,2015,5,2015-05-10,Spain,Catalunya,catalunya-4,Spain
+922,2015,6,2015-05-24,Monaco,Monaco,monaco-6,Monaco
+923,2015,7,2015-06-07,Canada,Gilles Villeneuve,montreal-6,Canada
+924,2015,8,2015-06-21,Austria,Red Bull Ring,spielberg-3,Austria
+925,2015,9,2015-07-05,Great Britain,Silverstone,silverstone-8,United Kingdom
+926,2015,10,2015-07-26,Hungary,Hungaroring,hungaroring-3,Hungary
+927,2015,11,2015-08-23,Belgium,Spa-Francorchamps,spa-francorchamps-4,Belgium
+928,2015,12,2015-09-06,Italy,Monza,monza-7,Italy
+929,2015,13,2015-09-20,Singapore,Marina Bay,marina-bay-3,Singapore
+930,2015,14,2015-09-27,Japan,Suzuka,suzuka-2,Japan
+931,2015,15,2015-10-11,Russia,Sirius,sirius-1,Russia
+932,2015,16,2015-10-25,United States,Americas,austin-1,United States of America
+933,2015,17,2015-11-01,Mexico,Hermanos Rodríguez,mexico-city-3,Mexico
+934,2015,18,2015-11-15,Brazil,José Carlos Pace,interlagos-2,Brazil
+935,2015,19,2015-11-29,Abu Dhabi,Yas Marina,yas-marina-1,United Arab Emirates
+936,2016,1,2016-03-20,Australia,Albert Park,melbourne-1,Australia
+937,2016,2,2016-04-03,Bahrain,Bahrain,bahrain-1,Bahrain
+938,2016,3,2016-04-17,China,Shanghai,shanghai-1,China
+939,2016,4,2016-05-01,Russia,Sirius,sirius-1,Russia
+940,2016,5,2016-05-15,Spain,Catalunya,catalunya-4,Spain
+941,2016,6,2016-05-29,Monaco,Monaco,monaco-6,Monaco
+942,2016,7,2016-06-12,Canada,Gilles Villeneuve,montreal-6,Canada
+943,2016,8,2016-06-19,Europe,Baku,baku-1,Azerbaijan
+944,2016,9,2016-07-03,Austria,Red Bull Ring,spielberg-3,Austria
+945,2016,10,2016-07-10,Great Britain,Silverstone,silverstone-8,United Kingdom
+946,2016,11,2016-07-24,Hungary,Hungaroring,hungaroring-3,Hungary
+947,2016,12,2016-07-31,Germany,Hockenheimring,hockenheimring-4,Germany
+948,2016,13,2016-08-28,Belgium,Spa-Francorchamps,spa-francorchamps-4,Belgium
+949,2016,14,2016-09-04,Italy,Monza,monza-7,Italy
+950,2016,15,2016-09-18,Singapore,Marina Bay,marina-bay-3,Singapore
+951,2016,16,2016-10-02,Malaysia,Sepang,sepang-1,Malaysia
+952,2016,17,2016-10-09,Japan,Suzuka,suzuka-2,Japan
+953,2016,18,2016-10-23,United States,Americas,austin-1,United States of America
+954,2016,19,2016-10-30,Mexico,Hermanos Rodríguez,mexico-city-3,Mexico
+955,2016,20,2016-11-13,Brazil,José Carlos Pace,interlagos-2,Brazil
+956,2016,21,2016-11-27,Abu Dhabi,Yas Marina,yas-marina-1,United Arab Emirates
+957,2017,1,2017-03-26,Australia,Albert Park,melbourne-1,Australia
+958,2017,2,2017-04-09,China,Shanghai,shanghai-1,China
+959,2017,3,2017-04-16,Bahrain,Bahrain,bahrain-1,Bahrain
+960,2017,4,2017-04-30,Russia,Sirius,sirius-1,Russia
+961,2017,5,2017-05-14,Spain,Catalunya,catalunya-4,Spain
+962,2017,6,2017-05-28,Monaco,Monaco,monaco-6,Monaco
+963,2017,7,2017-06-11,Canada,Gilles Villeneuve,montreal-6,Canada
+964,2017,8,2017-06-25,Azerbaijan,Baku,baku-1,Azerbaijan
+965,2017,9,2017-07-09,Austria,Red Bull Ring,spielberg-3,Austria
+966,2017,10,2017-07-16,Great Britain,Silverstone,silverstone-8,United Kingdom
+967,2017,11,2017-07-30,Hungary,Hungaroring,hungaroring-3,Hungary
+968,2017,12,2017-08-27,Belgium,Spa-Francorchamps,spa-francorchamps-4,Belgium
+969,2017,13,2017-09-03,Italy,Monza,monza-7,Italy
+970,2017,14,2017-09-17,Singapore,Marina Bay,marina-bay-3,Singapore
+971,2017,15,2017-10-01,Malaysia,Sepang,sepang-1,Malaysia
+972,2017,16,2017-10-08,Japan,Suzuka,suzuka-2,Japan
+973,2017,17,2017-10-22,United States,Americas,austin-1,United States of America
+974,2017,18,2017-10-29,Mexico,Hermanos Rodríguez,mexico-city-3,Mexico
+975,2017,19,2017-11-12,Brazil,José Carlos Pace,interlagos-2,Brazil
+976,2017,20,2017-11-26,Abu Dhabi,Yas Marina,yas-marina-1,United Arab Emirates
+977,2018,1,2018-03-25,Australia,Albert Park,melbourne-1,Australia
+978,2018,2,2018-04-08,Bahrain,Bahrain,bahrain-1,Bahrain
+979,2018,3,2018-04-15,China,Shanghai,shanghai-1,China
+980,2018,4,2018-04-29,Azerbaijan,Baku,baku-1,Azerbaijan
+981,2018,5,2018-05-13,Spain,Catalunya,catalunya-4,Spain
+982,2018,6,2018-05-27,Monaco,Monaco,monaco-6,Monaco
+983,2018,7,2018-06-10,Canada,Gilles Villeneuve,montreal-6,Canada
+984,2018,8,2018-06-24,France,Paul Ricard,paul-ricard-3,France
+985,2018,9,2018-07-01,Austria,Red Bull Ring,spielberg-3,Austria
+986,2018,10,2018-07-08,Great Britain,Silverstone,silverstone-8,United Kingdom
+987,2018,11,2018-07-22,Germany,Hockenheimring,hockenheimring-4,Germany
+988,2018,12,2018-07-29,Hungary,Hungaroring,hungaroring-3,Hungary
+989,2018,13,2018-08-26,Belgium,Spa-Francorchamps,spa-francorchamps-4,Belgium
+990,2018,14,2018-09-02,Italy,Monza,monza-7,Italy
+991,2018,15,2018-09-16,Singapore,Marina Bay,marina-bay-3,Singapore
+992,2018,16,2018-09-30,Russia,Sirius,sirius-1,Russia
+993,2018,17,2018-10-07,Japan,Suzuka,suzuka-2,Japan
+994,2018,18,2018-10-21,United States,Americas,austin-1,United States of America
+995,2018,19,2018-10-28,Mexico,Hermanos Rodríguez,mexico-city-3,Mexico
+996,2018,20,2018-11-11,Brazil,José Carlos Pace,interlagos-2,Brazil
+997,2018,21,2018-11-25,Abu Dhabi,Yas Marina,yas-marina-1,United Arab Emirates
+998,2019,1,2019-03-17,Australia,Albert Park,melbourne-1,Australia
+999,2019,2,2019-03-31,Bahrain,Bahrain,bahrain-1,Bahrain
+1000,2019,3,2019-04-14,China,Shanghai,shanghai-1,China
+1001,2019,4,2019-04-28,Azerbaijan,Baku,baku-1,Azerbaijan
+1002,2019,5,2019-05-12,Spain,Catalunya,catalunya-4,Spain
+1003,2019,6,2019-05-26,Monaco,Monaco,monaco-6,Monaco
+1004,2019,7,2019-06-09,Canada,Gilles Villeneuve,montreal-6,Canada
+1005,2019,8,2019-06-23,France,Paul Ricard,paul-ricard-3,France
+1006,2019,9,2019-06-30,Austria,Red Bull Ring,spielberg-3,Austria
+1007,2019,10,2019-07-14,Great Britain,Silverstone,silverstone-8,United Kingdom
+1008,2019,11,2019-07-28,Germany,Hockenheimring,hockenheimring-4,Germany
+1009,2019,12,2019-08-04,Hungary,Hungaroring,hungaroring-3,Hungary
+1010,2019,13,2019-09-01,Belgium,Spa-Francorchamps,spa-francorchamps-4,Belgium
+1011,2019,14,2019-09-08,Italy,Monza,monza-7,Italy
+1012,2019,15,2019-09-22,Singapore,Marina Bay,marina-bay-3,Singapore
+1013,2019,16,2019-09-29,Russia,Sirius,sirius-1,Russia
+1014,2019,17,2019-10-13,Japan,Suzuka,suzuka-2,Japan
+1015,2019,18,2019-10-27,Mexico,Hermanos Rodríguez,mexico-city-3,Mexico
+1016,2019,19,2019-11-03,United States,Americas,austin-1,United States of America
+1017,2019,20,2019-11-17,Brazil,José Carlos Pace,interlagos-2,Brazil
+1018,2019,21,2019-12-01,Abu Dhabi,Yas Marina,yas-marina-1,United Arab Emirates
+1019,2020,1,2020-07-05,Austria,Red Bull Ring,spielberg-3,Austria
+1020,2020,2,2020-07-12,Styria,Red Bull Ring,spielberg-3,Austria
+1021,2020,3,2020-07-19,Hungary,Hungaroring,hungaroring-3,Hungary
+1022,2020,4,2020-08-02,Great Britain,Silverstone,silverstone-8,United Kingdom
+1023,2020,5,2020-08-09,70th Anniversary,Silverstone,silverstone-8,United Kingdom
+1024,2020,6,2020-08-16,Spain,Catalunya,catalunya-4,Spain
+1025,2020,7,2020-08-30,Belgium,Spa-Francorchamps,spa-francorchamps-4,Belgium
+1026,2020,8,2020-09-06,Italy,Monza,monza-7,Italy
+1027,2020,9,2020-09-13,Tuscany,Mugello,mugello-1,Italy
+1028,2020,10,2020-09-27,Russia,Sirius,sirius-1,Russia
+1029,2020,11,2020-10-11,Eifel,Nürburgring,nurburgring-4,Germany
+1030,2020,12,2020-10-25,Portugal,Portimão,portimao-1,Portugal
+1031,2020,13,2020-11-01,Emilia Romagna,Enzo e Dino Ferrari,imola-3,Italy
+1032,2020,14,2020-11-15,Turkey,İstanbul Park,istanbul-1,Turkey
+1033,2020,15,2020-11-29,Bahrain,Bahrain,bahrain-1,Bahrain
+1034,2020,16,2020-12-06,Sakhir,Bahrain,bahrain-3,Bahrain
+1035,2020,17,2020-12-13,Abu Dhabi,Yas Marina,yas-marina-1,United Arab Emirates
+1036,2021,1,2021-03-28,Bahrain,Bahrain,bahrain-1,Bahrain
+1037,2021,2,2021-04-18,Emilia Romagna,Enzo e Dino Ferrari,imola-3,Italy
+1038,2021,3,2021-05-02,Portugal,Portimão,portimao-1,Portugal
+1039,2021,4,2021-05-09,Spain,Catalunya,catalunya-5,Spain
+1040,2021,5,2021-05-23,Monaco,Monaco,monaco-6,Monaco
+1041,2021,6,2021-06-06,Azerbaijan,Baku,baku-1,Azerbaijan
+1042,2021,7,2021-06-20,France,Paul Ricard,paul-ricard-3,France
+1043,2021,8,2021-06-27,Styria,Red Bull Ring,spielberg-3,Austria
+1044,2021,9,2021-07-04,Austria,Red Bull Ring,spielberg-3,Austria
+1045,2021,10,2021-07-18,Great Britain,Silverstone,silverstone-8,United Kingdom
+1046,2021,11,2021-08-01,Hungary,Hungaroring,hungaroring-3,Hungary
+1047,2021,12,2021-08-29,Belgium,Spa-Francorchamps,spa-francorchamps-4,Belgium
+1048,2021,13,2021-09-05,Netherlands,Zandvoort,zandvoort-5,Netherlands
+1049,2021,14,2021-09-12,Italy,Monza,monza-7,Italy
+1050,2021,15,2021-09-26,Russia,Sirius,sirius-1,Russia
+1051,2021,16,2021-10-10,Turkey,İstanbul Park,istanbul-1,Turkey
+1052,2021,17,2021-10-24,United States,Americas,austin-1,United States of America
+1053,2021,18,2021-11-07,Mexico,Hermanos Rodríguez,mexico-city-3,Mexico
+1054,2021,19,2021-11-14,São Paulo,José Carlos Pace,interlagos-2,Brazil
+1055,2021,20,2021-11-21,Qatar,Lusail,lusail-1,Qatar
+1056,2021,21,2021-12-05,Saudi Arabia,Jeddah,jeddah-1,Saudi Arabia
+1057,2021,22,2021-12-12,Abu Dhabi,Yas Marina,yas-marina-2,United Arab Emirates
+1058,2022,1,2022-03-20,Bahrain,Bahrain,bahrain-1,Bahrain
+1059,2022,2,2022-03-27,Saudi Arabia,Jeddah,jeddah-1,Saudi Arabia
+1060,2022,3,2022-04-10,Australia,Albert Park,melbourne-2,Australia
+1061,2022,4,2022-04-24,Emilia Romagna,Enzo e Dino Ferrari,imola-3,Italy
+1062,2022,5,2022-05-08,Miami,Miami,miami-1,United States of America
+1063,2022,6,2022-05-22,Spain,Catalunya,catalunya-5,Spain
+1064,2022,7,2022-05-29,Monaco,Monaco,monaco-6,Monaco
+1065,2022,8,2022-06-12,Azerbaijan,Baku,baku-1,Azerbaijan
+1066,2022,9,2022-06-19,Canada,Gilles Villeneuve,montreal-6,Canada
+1067,2022,10,2022-07-03,Great Britain,Silverstone,silverstone-8,United Kingdom
+1068,2022,11,2022-07-10,Austria,Red Bull Ring,spielberg-3,Austria
+1069,2022,12,2022-07-24,France,Paul Ricard,paul-ricard-3,France
+1070,2022,13,2022-07-31,Hungary,Hungaroring,hungaroring-3,Hungary
+1071,2022,14,2022-08-28,Belgium,Spa-Francorchamps,spa-francorchamps-4,Belgium
+1072,2022,15,2022-09-04,Netherlands,Zandvoort,zandvoort-5,Netherlands
+1073,2022,16,2022-09-11,Italy,Monza,monza-7,Italy
+1074,2022,17,2022-10-02,Singapore,Marina Bay,marina-bay-3,Singapore
+1075,2022,18,2022-10-09,Japan,Suzuka,suzuka-2,Japan
+1076,2022,19,2022-10-23,United States,Americas,austin-1,United States of America
+1077,2022,20,2022-10-30,Mexico,Hermanos Rodríguez,mexico-city-3,Mexico
+1078,2022,21,2022-11-13,São Paulo,José Carlos Pace,interlagos-2,Brazil
+1079,2022,22,2022-11-20,Abu Dhabi,Yas Marina,yas-marina-2,United Arab Emirates
+1080,2023,1,2023-03-05,Bahrain,Bahrain,bahrain-1,Bahrain
+1081,2023,2,2023-03-19,Saudi Arabia,Jeddah,jeddah-1,Saudi Arabia
+1082,2023,3,2023-04-02,Australia,Albert Park,melbourne-2,Australia
+1083,2023,4,2023-04-30,Azerbaijan,Baku,baku-1,Azerbaijan
+1084,2023,5,2023-05-07,Miami,Miami,miami-1,United States of America
+1085,2023,6,2023-05-28,Monaco,Monaco,monaco-6,Monaco
+1086,2023,7,2023-06-04,Spain,Catalunya,catalunya-6,Spain
+1087,2023,8,2023-06-18,Canada,Gilles Villeneuve,montreal-6,Canada
+1088,2023,9,2023-07-02,Austria,Red Bull Ring,spielberg-3,Austria
+1089,2023,10,2023-07-09,Great Britain,Silverstone,silverstone-8,United Kingdom
+1090,2023,11,2023-07-23,Hungary,Hungaroring,hungaroring-3,Hungary
+1091,2023,12,2023-07-30,Belgium,Spa-Francorchamps,spa-francorchamps-4,Belgium
+1092,2023,13,2023-08-27,Netherlands,Zandvoort,zandvoort-5,Netherlands
+1093,2023,14,2023-09-03,Italy,Monza,monza-7,Italy
+1094,2023,15,2023-09-17,Singapore,Marina Bay,marina-bay-4,Singapore
+1095,2023,16,2023-09-24,Japan,Suzuka,suzuka-2,Japan
+1096,2023,17,2023-10-08,Qatar,Lusail,lusail-1,Qatar
+1097,2023,18,2023-10-22,United States,Americas,austin-1,United States of America
+1098,2023,19,2023-10-29,Mexico,Hermanos Rodríguez,mexico-city-3,Mexico
+1099,2023,20,2023-11-05,São Paulo,José Carlos Pace,interlagos-2,Brazil
+1100,2023,21,2023-11-19,Las Vegas,Las Vegas,las-vegas-1,United States of America
+1101,2023,22,2023-11-26,Abu Dhabi,Yas Marina,yas-marina-2,United Arab Emirates
+1102,2024,1,2024-03-02,Bahrain,Bahrain,bahrain-1,Bahrain
+1103,2024,2,2024-03-09,Saudi Arabia,Jeddah,jeddah-1,Saudi Arabia
+1104,2024,3,2024-03-24,Australia,Albert Park,melbourne-2,Australia
+1105,2024,4,2024-04-07,Japan,Suzuka,suzuka-2,Japan
+1106,2024,5,2024-04-21,China,Shanghai,shanghai-1,China
+1107,2024,6,2024-05-05,Miami,Miami,miami-1,United States of America
+1108,2024,7,2024-05-19,Emilia Romagna,Enzo e Dino Ferrari,imola-3,Italy
+1109,2024,8,2024-05-26,Monaco,Monaco,monaco-6,Monaco
+1110,2024,9,2024-06-09,Canada,Gilles Villeneuve,montreal-6,Canada
+1111,2024,10,2024-06-23,Spain,Catalunya,catalunya-6,Spain
+1112,2024,11,2024-06-30,Austria,Red Bull Ring,spielberg-3,Austria
+1113,2024,12,2024-07-07,Great Britain,Silverstone,silverstone-8,United Kingdom
+1114,2024,13,2024-07-21,Hungary,Hungaroring,hungaroring-3,Hungary
+1115,2024,14,2024-07-28,Belgium,Spa-Francorchamps,spa-francorchamps-4,Belgium
+1116,2024,15,2024-08-25,Netherlands,Zandvoort,zandvoort-5,Netherlands
+1117,2024,16,2024-09-01,Italy,Monza,monza-7,Italy
+1118,2024,17,2024-09-15,Azerbaijan,Baku,baku-1,Azerbaijan
+1119,2024,18,2024-09-22,Singapore,Marina Bay,marina-bay-4,Singapore
+1120,2024,19,2024-10-20,United States,Americas,austin-1,United States of America
+1121,2024,20,2024-10-27,Mexico,Hermanos Rodríguez,mexico-city-3,Mexico
+1122,2024,21,2024-11-03,São Paulo,José Carlos Pace,interlagos-2,Brazil
+1123,2024,22,2024-11-24,Las Vegas,Las Vegas,las-vegas-1,United States of America
+1124,2024,23,2024-12-01,Qatar,Lusail,lusail-1,Qatar
+1125,2024,24,2024-12-08,Abu Dhabi,Yas Marina,yas-marina-2,United Arab Emirates
+1126,2025,1,2025-03-16,Australia,Albert Park,melbourne-2,Australia
+1127,2025,2,2025-03-23,China,Shanghai,shanghai-1,China
+1128,2025,3,2025-04-06,Japan,Suzuka,suzuka-2,Japan
+1129,2025,4,2025-04-13,Bahrain,Bahrain,bahrain-1,Bahrain
+1130,2025,5,2025-04-20,Saudi Arabia,Jeddah,jeddah-1,Saudi Arabia
+1131,2025,6,2025-05-04,Miami,Miami,miami-1,United States of America
+1132,2025,7,2025-05-18,Emilia Romagna,Enzo e Dino Ferrari,imola-3,Italy
+1133,2025,8,2025-05-25,Monaco,Monaco,monaco-6,Monaco
+1134,2025,9,2025-06-01,Spain,Catalunya,catalunya-6,Spain
+1135,2025,10,2025-06-15,Canada,Gilles Villeneuve,montreal-6,Canada
+1136,2025,11,2025-06-29,Austria,Red Bull Ring,spielberg-3,Austria
+1137,2025,12,2025-07-06,Great Britain,Silverstone,silverstone-8,United Kingdom
+1138,2025,13,2025-07-27,Belgium,Spa-Francorchamps,spa-francorchamps-4,Belgium
+1139,2025,14,2025-08-03,Hungary,Hungaroring,hungaroring-3,Hungary
+1140,2025,15,2025-08-31,Netherlands,Zandvoort,zandvoort-5,Netherlands
+1141,2025,16,2025-09-07,Italy,Monza,monza-7,Italy
+1142,2025,17,2025-09-21,Azerbaijan,Baku,baku-1,Azerbaijan
+1143,2025,18,2025-10-05,Singapore,Marina Bay,marina-bay-4,Singapore
+1144,2025,19,2025-10-19,United States,Americas,austin-1,United States of America
+1145,2025,20,2025-10-26,Mexico,Hermanos Rodríguez,mexico-city-3,Mexico
+1146,2025,21,2025-11-09,São Paulo,José Carlos Pace,interlagos-2,Brazil
+1147,2025,22,2025-11-23,Las Vegas,Las Vegas,las-vegas-1,United States of America
+1148,2025,23,2025-11-30,Qatar,Lusail,lusail-1,Qatar
+1149,2025,24,2025-12-07,Abu Dhabi,Yas Marina,yas-marina-2,United Arab Emirates
+1150,2026,1,2026-03-08,Australia,Albert Park,melbourne-2,Australia
+1151,2026,2,2026-03-15,China,Shanghai,shanghai-1,China
+1152,2026,3,2026-03-29,Japan,Suzuka,suzuka-2,Japan
+1153,2026,4,2026-05-03,Miami,Miami,miami-1,United States of America
+1154,2026,5,2026-05-24,Canada,Gilles Villeneuve,montreal-6,Canada
+1155,2026,6,2026-06-07,Monaco,Monaco,monaco-6,Monaco
+1156,2026,7,2026-06-14,Barcelona-Catalunya,Catalunya,catalunya-6,Spain
+1157,2026,8,2026-06-28,Austria,Red Bull Ring,spielberg-3,Austria
+1158,2026,9,2026-07-05,Great Britain,Silverstone,silverstone-8,United Kingdom
+1159,2026,10,2026-07-19,Belgium,Spa-Francorchamps,spa-francorchamps-4,Belgium
+1160,2026,11,2026-07-26,Hungary,Hungaroring,hungaroring-3,Hungary
+1161,2026,12,2026-08-23,Netherlands,Zandvoort,zandvoort-5,Netherlands
+1162,2026,13,2026-09-06,Italy,Monza,monza-7,Italy
+1163,2026,14,2026-09-13,Spain,Madring,madring-1,Spain
+1164,2026,15,2026-09-26,Azerbaijan,Baku,baku-1,Azerbaijan
+1165,2026,16,2026-10-04,Bahrain,Sepang,sepang-1,Malaysia
+1166,2026,17,2026-10-11,Singapore,Marina Bay,marina-bay-4,Singapore
+1167,2026,18,2026-10-25,United States,Americas,austin-1,United States of America
+1168,2026,19,2026-11-01,Mexico,Hermanos Rodríguez,mexico-city-3,Mexico
+1169,2026,20,2026-11-08,São Paulo,José Carlos Pace,interlagos-2,Brazil
+1170,2026,21,2026-11-22,Las Vegas,Las Vegas,las-vegas-1,United States of America
+1171,2026,22,2026-11-29,Qatar,Lusail,lusail-1,Qatar
+1172,2026,23,2026-12-06,Abu Dhabi,Yas Marina,yas-marina-2,United Arab Emirates

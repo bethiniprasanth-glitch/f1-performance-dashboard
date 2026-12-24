@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Formula 1 results and predictions, 1950–2026</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Formula 1 results, 1950–2026</h1>
+    <nav aria-label="Pages">
+      <a href="#standings">Standings</a>
+      <a href="#compare">Compare</a>
+      <a href="#grid">Starting grid</a>
+      <a href="#predictions">Predictions</a>
+    </nav>
+  </div>
+  <svg class="car" viewBox="0 0 120 34" aria-hidden="true"><path fill="#fff" d="M2 6h15v5h-4l3 6h18l8-9h12l5 7 26 5 22 4h11v4H22v-5H7l-3-9H2z"/><g fill="#14181c" stroke="#fff" stroke-width="2"><circle cx="24" cy="24" r="8"/><circle cx="91" cy="24" r="8"/></g></svg>
+</header>
+
+<main class="wrap">
+  <div class="filters" id="filters">
+    <label>From <select id="from"></select></label>
+    <label>To <select id="to"></select></label>
+    <label id="kindLabel">Show <select id="kind"><option value="drivers">Drivers</option><option value="teams">Teams</option></select></label>
+    <span id="summary" aria-live="polite"></span>
+  </div>
+
+  <section id="view-standings">
+    <figure><img src="images/standings.jpg" alt="Red Ferrari Formula 1 car taking a corner at the 2024 Dutch Grand Prix"><figcaption>Dutch Grand Prix, 2024. Photo: <a href="https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3912_by_Stepro.jpg">Steffen Prößdorf</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, cropped</figcaption></figure>
+    <h2 id="standingsTitle"></h2>
+    <div class="scroll"><table id="standingsTable"></table></div>
+    <button id="more" type="button"></button>
+    <p class="note">Select a column heading to sort. Points systems have changed over time, so use wins or win rate to compare different eras.</p>
+  </section>
+
+  <section id="view-compare" hidden>
+    <figure><img src="images/compare.jpg" alt="Lewis Hamilton carrying a British flag from his car after winning at Silverstone in 2021"><figcaption>Lewis Hamilton after winning at Silverstone, 2021. Photo: <a href="https://commons.wikimedia.org/wiki/File:Lewis_Hamilton_2021_Silverstone_Win_(51350286770).jpg">Jen Ross</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, cropped</figcaption></figure>
+    <h2>Head to head</h2>
+    <div class="filters inline">
+      <label><i class="key one"></i> First <select id="one"></select></label>
+      <label><i class="key two"></i> Second <select id="two"></select></label>
+    </div>
+    <div class="scroll"><table id="compareTable" class="narrow"></table></div>
+    <h3>Wins per season</h3>
+    <div class="scroll" id="chart"></div>
+  </section>
+
+  <section id="view-grid" hidden>
+    <figure><img src="images/grid.jpg" alt="Cars colliding at the first corner of the 2008 Turkish Grand Prix, one lifted into the air"><figcaption>First corner, Turkish Grand Prix, 2008. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giancarlo_Fisichella_over_Kazuki_Nakajima_istanbul_2008.jpg">F1almanah.mk</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, cropped</figcaption></figure>
+    <h2>Win rate by starting position</h2>
+    <div class="scroll"><div class="columns" id="gridChart"></div></div>
+    <p class="note">Share of starts from each position that ended in a win. Position 1 is the front of the grid. Pit-lane starts are left out.</p>
+  </section>
+
+  <section id="view-predictions" hidden>
+    <figure><img src="images/predictions.jpg" alt="Drivers spraying champagne on the podium at the 2019 Chinese Grand Prix"><figcaption>Podium, Chinese Grand Prix, 2019. Photo: <a href="https://commons.wikimedia.org/wiki/File:2019_Chinese_Grand_Prix,_Champagne_Time_(47553430762).jpg">emperornie</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, cropped</figcaption></figure>
+    <h2>What if they start here?</h2>
+    <div class="filters inline">
+      <label>Driver <select id="pDriver"></select></label>
+      <label>Starting position <select id="pGrid"></select></label>
+    </div>
+    <dl class="chances"><div id="pFace"></div><div><dt>Chance of a win</dt><dd id="pWin"></dd></div><div><dt>Chance of a podium (top 3)</dt><dd id="pPodium"></dd></div></dl>
+    <p class="note" id="pNote" aria-live="polite"></p>
+
+    <h2>Predicted and actual podiums</h2>
+    <div class="filters inline"><label>Season <select id="pYear"></select></label><span id="pSummary"></span></div>
+    <div class="scroll"><table id="races"></table></div>
+
+    <h2>How reliable is it?</h2>
+    <div class="scroll"><table id="accuracy" class="narrow"></table></div>
+    <p class="note" id="reliability"></p>
+  </section>
+</main>
+
+<footer class="wrap">Data: <a href="https://github.com/f1db/f1db">F1DB</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>), summarised for this page. <a href="credits.html">Driver photo credits</a>. Unofficial project, not connected with Formula 1.</footer>
+<script src="photos.js"></script>
+<script src="data.js"></script>
+<script src="predictions.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
