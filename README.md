@@ -7,7 +7,7 @@ This project answers those questions with every Formula 1 World Championship rac
 
 ## Try it
 
-Open `docs/index.html` in any browser. No installation is needed.
+**[Open the live dashboard](https://f1-performance-dashboard.vercel.app)**, or open `docs/index.html` in any browser. No installation is needed.
 
 - **Standings:** sortable driver and team records for any range of seasons
 - **Compare:** two drivers or teams side by side, with wins per season
