@@ -230,7 +230,7 @@ Try two more seasons. If someone asks how you know the dashboard is right, this 
 
 1. Save the report as `f1_dashboard.pbix` in this project folder.
 2. Save a screenshot of each page in `screenshots/` as `overview.png`, `seasons.png` and `grid_vs_finish.png`.
-3. In `README.md`, find **Dashboard screenshots** and follow the note there.
+3. Add them under **Screenshots** in `README.md`, the same way as the web page images, and add Power BI to the **Tools** line.
 
 ## Be ready to explain
 

@@ -3,7 +3,7 @@
 Which drivers and teams win the most, how do seasons differ, and how much does starting position matter?
 This project answers those questions with every Formula 1 World Championship race from 1950 to 2026: 1,172 races and 27,797 result rows.
 
-**Tools:** Python (pandas, scikit-learn) to prepare the data and make predictions, SQL (SQLite) to analyse it, HTML and JavaScript for the web page, Power BI for the report, Excel to check the numbers.
+**Tools:** Python (pandas, scikit-learn) to prepare the data and make predictions, SQL (SQLite) to analyse it, HTML and JavaScript for the web page, Excel for the query results.
 
 ## Try it
 
@@ -16,15 +16,14 @@ Open `docs/index.html` in any browser. No installation is needed.
 
 SQL calculates the season totals and Python trains the model. The page adds up the seasons you choose.
 
-## Dashboard screenshots
+## Screenshots
 
-<!-- SCREENSHOTS GO HERE
-Save the images in screenshots/, delete the "Coming soon" line below, and move these three lines out of this comment:
-![Overview page](screenshots/overview.png)
-![Season comparison page](screenshots/seasons.png)
-![Grid to finish page](screenshots/grid_vs_finish.png)
--->
-*Coming soon. The report is built by following [POWER_BI_GUIDE.md](POWER_BI_GUIDE.md).*
+![Driver standings, 1950 to 2026](screenshots/standings.jpg)
+![Two drivers compared](screenshots/compare.jpg)
+![Win rate by starting position](screenshots/grid.jpg)
+![Podium predictions](screenshots/predictions.jpg)
+
+The same data can also be used in Power BI. [POWER_BI_GUIDE.md](POWER_BI_GUIDE.md) explains how to build a report from it.
 
 ## Findings
 
@@ -77,7 +76,8 @@ The first script downloads the data (about 5 MB), cleans and checks it. The seco
 | `predict.py` | Trains and tests the prediction model |
 | `output/f1_query_results.xlsx` | Query results, one sheet per query |
 | `docs/` | The interactive web page and its data |
-| `POWER_BI_GUIDE.md` | Steps to build the report |
+| `fetch_photos.py` | Downloads the driver photos and their credits |
+| `POWER_BI_GUIDE.md` | Steps to build a Power BI report from the data |
 
 `f1.db` is a SQLite database created by the first script. You can open it with [DB Browser for SQLite](https://sqlitebrowser.org/) and run the queries by hand.
 
